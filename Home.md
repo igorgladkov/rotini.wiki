@@ -1,4 +1,4 @@
-#### What is it?
+#### What is Project Rotini?
 An alternative OpenHAB Android client with dashboard-like interface, Tasker integration, theming, and more.
 
 #### How to get it?
