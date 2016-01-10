@@ -1,4 +1,4 @@
-### Configuration
+## Configuration
 <dl>
   <dt>Type</dt>
   <dd>music</dd>
@@ -80,7 +80,7 @@
   </dd>
 </dl>
 
-### Examples
+## Examples
 ```
 Frame label="{widget:music,size:fill}" {
   Text item=Sonos_Track label="{item:track}"
@@ -108,3 +108,32 @@ Frame label="{widget:music,size:2x1}" {
 }
 ```
 [[images/widget-music-2x1.png]]
+
+## Extras
+#### Album cover
+This is an example of how to retrieve album cover based on artist and album from Spotify API:
+```
+import java.net.URLEncoder
+
+rule "Album Cover"
+when
+  Item Sonos_Artist changed or
+  Item Sonos_Album changed
+then
+  var requestUrl = String::format("https://api.spotify.com/v1/search?type=album&q=%s+%s",
+    URLEncoder::encode(Sonos_Artist.state.toString, "UTF-8"),
+    URLEncoder::encode(Sonos_Album.state.toString, "UTF-8")
+  )
+  
+  var responseJson = sendHttpGetRequest(requestUrl)
+  var String coverUri = transform("JSONPATH", "$.albums.items[0].images[0].url", responseJson)
+  
+  // check for errors by comparing the transform output to the responseJson
+  if (!coverUri.equals(responseJson)) {
+    Sonos_Cover.postUpdate(coverUri)
+  }
+  else {
+    Sonos_Cover.postUpdate("")
+  }
+end
+```
