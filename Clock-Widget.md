@@ -14,9 +14,8 @@
 ```
 Frame label="{widget:clock}"
 ```
+[[images/widget-clock.png]]
 
 ```
 Frame label="{widget:clock,size:3x2}"
 ```
-
-[[images/widget-clock.png]]
