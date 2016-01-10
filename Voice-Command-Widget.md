@@ -1,4 +1,4 @@
-### Configuration
+## Configuration
 <dl>
   <dt>Type</dt>
   <dd>voice-command</dd>
@@ -10,7 +10,7 @@
   <dd><i>None</i></dd>
 </dl>
 
-### Examples
+## Examples
 ```
 Frame label="{widget:voice-command}"
 ```
