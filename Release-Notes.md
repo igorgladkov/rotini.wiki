@@ -6,7 +6,7 @@
   * {widget:music-compact} replaced with {widget:music,size:2x1}
 * New: Support for multiple widget sizes for selected widgets (see [Widget Sizes](Widget-Sizes) for more information)
 * New: Clock Square widget
-* Fix: https://github.com/igorgladkov/rotini/issues/19
+* Fix: [#19](../../issues/19)
 
 ### 0.1.15
 * Improvement in reporting on invalid widget configurations: showing default widget with an error when widget type could not be determined, as well as more details about configuration problems for all widgets﻿.
