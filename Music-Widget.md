@@ -102,6 +102,7 @@ Frame label="{widget:music,size:2x1}" {
   Text item=Sonos_Album label="{item:album}"
   Text item=Sonos_Artist label="{item:artist}"
   Switch item=Sonos_Play_Pause label="{item:play-pause}"
+  Switch item=Sonos_Skip_Next label="{item:skip-next}"
   Setpoint item=Sonos_Volume label="{item:volume}"
   Switch item=Sonos_Mute label="{item:mute}"
 }
