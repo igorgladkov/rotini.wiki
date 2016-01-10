@@ -1,0 +1,16 @@
+### Configuration
+<dl>
+  <dt>Type</dt>
+  <dd>voice-command</dd>
+  <dt>Default size</dt>
+  <dd>1x1</dd>
+  <dt>Additional sizes</dt>
+  <dd>None</dd>
+</dl>
+
+### Examples
+```
+Frame label="{widget:voice-command}"
+```
+
+[[images/widget-voice-command.png]]
