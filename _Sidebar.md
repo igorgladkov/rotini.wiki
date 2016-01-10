@@ -1,4 +1,5 @@
 ## [[Home]]
+
 ## Configuration
 * [[Sitemaps]]
 * [[Widgets]]
@@ -9,4 +10,5 @@
   * [Voice Command](Voice-Command-Widget)
 * [Widget Sizes](Widget-Sizes)
 * [[Icons]]
+
 ## [Release Notes](Release-Notes)
