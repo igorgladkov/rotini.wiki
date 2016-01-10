@@ -1,4 +1,4 @@
-### Configuration
+## Configuration
 <dl>
   <dt>Type</dt>
   <dd>clock-square</dd>
@@ -13,7 +13,7 @@
   </dd>
 </dl>
 
-### Examples
+## Examples
 ```
 Frame label="{widget:clock-square}"
 ```
