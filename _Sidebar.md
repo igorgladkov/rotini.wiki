@@ -7,5 +7,5 @@
   * [Music](Music-Widget)
   * [Temperature](Temperature-Widget)
   * [Voice Command](Voice-Command-Widget)
-* [Widget Sizes](Widgets-Sizes)
+* [Widget Sizes](Widget-Sizes)
 * [[Icons]]
