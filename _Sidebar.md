@@ -5,4 +5,6 @@
   * [Clock](Clock-Widget)
   * [Clock Square](Clock-Square-Widget)
   * [Music](Music-Widget)
+  * [Temperature](Temperature-Widget)
+  * [Voice Command](Voice-Command-Widget)
 * [[Icons]]
