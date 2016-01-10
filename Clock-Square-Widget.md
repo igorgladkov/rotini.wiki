@@ -5,7 +5,10 @@
   <dt>Default size</dt>
   <dd>2x2</dd>
   <dt>Additional sizes</dt>
-  <dd>1x1<br />3x3</dd>
+  <dd>
+    1x1<br />
+    3x3
+  </dd>
 </dl>
 
 ### Examples
