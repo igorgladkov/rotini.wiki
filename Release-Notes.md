@@ -1,17 +1,22 @@
 ### 0.2.16
-TBC
+* **Breaking changes:**
+  * {widget:weather-compact} replaced with {widget:weather,size:1x1}
+  * {widget:weather-vertical} replaced with {widget:weather,size:1x2}
+  * {widget:weather-simple-vertical} replaced with {widget:weather-simple,size:1x2}
+  * {widget:music-compact} replaced with {widget:music,size:2x1}
+* New: Support for multiple widget sizes for selected widgets (see [Widget Sizes](Widget-Sizes) for more information)
+* New: Clock Square widget
+* Fix: [#19](../../issues/19)
 
 ### 0.1.15
-Improvement in reporting on invalid widget configurations: showing default widget with an error when widget type could not be determined, as well as more details about configuration problems for all widgets﻿.
+* Improvement in reporting on invalid widget configurations: showing default widget with an error when widget type could not be determined, as well as more details about configuration problems for all widgets﻿.
 
 ### 0.1.14
-Support for humidity and air quality items in Temperature widget.  
-Support for sitemaps with only widgets and no subpages (tabs)
-
-Fix for Temperature widget incorrectly displaying temperatures below 0
+* Improvement: Support for humidity and air quality items in Temperature widget.  
+* Improvement: Support for sitemaps with only widgets and no subpages (tabs)
+* Fix: Temperature widget incorrectly displaying temperatures below 0
 
 ### 0.1.13
-Contact sensor widget has been renamed to Binary sensor widget.  
-All binary sensor widgets (binary, motion, door, window, water) now allow both switch and contact item types.
-
-Lots of bug fixes.
+* **Breaking changes:** Contact sensor widget has been renamed to Binary sensor widget.  
+* Improvement: All binary sensor widgets (binary, motion, door, window, water) now allow both switch and contact item types.
+* Lots of bug fixes.
