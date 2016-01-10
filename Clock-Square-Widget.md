@@ -2,6 +2,8 @@
 <dl>
   <dt>Type</dt>
   <dd>clock-square</dd>
+  <dt>Items</dt>
+  <dd><i>None</i></dd>
   <dt>Default size</dt>
   <dd>2x2</dd>
   <dt>Additional sizes</dt>
