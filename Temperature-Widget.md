@@ -1,4 +1,4 @@
-### Configuration
+## Configuration
 <dl>
   <dt>Type</dt>
   <dd>temperature</dd>
@@ -37,7 +37,7 @@
   <dd>None</dd>
 </dl>
 
-### Examples
+## Examples
 ```
 Frame label="{widget:temperature}" {
   Text item=Home_Temperature label="{item:temperature}"
