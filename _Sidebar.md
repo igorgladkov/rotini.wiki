@@ -2,6 +2,6 @@
 ## Configuration
 * [[Sitemaps]]
 * [[Widgets]]
-  * [[Clock-Widget]]
-  * [[Clock-Square-Widget]]
+  * [Clock](Clock-Widget)
+  * [Clock Square](Clock-Square-Widget)
 * [[Icons]]
