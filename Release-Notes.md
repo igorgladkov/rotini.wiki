@@ -1,3 +1,7 @@
+### 0.2.17
+* Fix: Light color picker not updating corresponding widget after brightness is changed
+* Fix: [#14](../issues/14)
+
 ### 0.2.16
 * **Breaking changes:**
   * {widget:weather-compact} replaced with {widget:weather,size:1x1}
