@@ -1,3 +1,7 @@
+### 0.2.18
+* Fix: [#32](../issues/32)
+* Possible fix for [#35](../issues/35)
+
 ### 0.2.17
 * Fix: Light color picker not updating corresponding widget after brightness is changed
 * Fix: [#14](../issues/14)
