@@ -1,3 +1,8 @@
+### 0.2.19
+* Improvement: Widget tiles are now snapping to screen edges to always fill vertical space
+* Fix: [#34](../issues/34) Tasker plugin crashes when any button is pressed 
+* Fix: [#29](../issues/29) Mode widget crashes when item state is not matching any options
+
 ### 0.2.18
 * Fix: [#32](../issues/32)
 * Possible fix for [#35](../issues/35)
