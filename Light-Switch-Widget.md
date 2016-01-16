@@ -43,11 +43,3 @@ Frame label="Bedroom Lights {widget:light-switch}" {
 }
 ```
 [[images/widget-light-switch.png]]
-
-#####
-```
-Frame label="Bedroom Lights {widget:light-switch,protected:true}" {
-  Switch item=Lights_Bedroom
-}
-```
-[[images/widget-switch-cancel.png]]
