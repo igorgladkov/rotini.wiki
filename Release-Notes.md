@@ -1,5 +1,5 @@
 ### 0.2.20
-* New: Protected state support for all switch-like widgets (switch, light-switch, lock, outlet)
+* New: Protected state support for all switch-like widgets ([switch](../wiki/Switch-Widget), [light-switch](../wiki/Light-Switch-Widget), [outlet](../wiki/Outlet-Widget)).
 * Fix: [#30](../issues/30) Image widget cuts off images in some layouts
 * Other bug fixes
 
