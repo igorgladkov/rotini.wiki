@@ -46,7 +46,7 @@ Frame label="Bedroom Fan {widget:switch}" icon="fan" {
 
 #####
 ```
-Frame label="Router Outlet {widget:switch,protected:true}" icon="fan" {
+Frame label="Router Outlet {widget:switch,protected:true}" icon="outlet" {
   Switch item=Outlet_Router
 }
 ```
