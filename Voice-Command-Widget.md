@@ -7,7 +7,7 @@
   <dt>Default size</dt>
   <dd>1x1</dd>
   <dt>Additional sizes</dt>
-  <dd><i>None</i></dd>
+  <dd>None</dd>
 </dl>
 
 ## Examples
