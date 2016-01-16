@@ -50,4 +50,5 @@ Frame label="Router Outlet {widget:switch,protected:true}" icon="outlet" {
   Switch item=Outlet_Router
 }
 ```
+[[images/widget-outlet-on.png]]
 [[images/widget-switch-cancel.png]]
