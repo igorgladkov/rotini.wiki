@@ -1,3 +1,8 @@
+### 0.2.20
+* New: Protected state support for all switch-like widgets (switch, light-switch, lock, outlet)
+* Fix: [#30](../issues/30) Image widget cuts off images in some layouts
+* Other bug fixes
+
 ### 0.2.19
 * Improvement: Widget tiles are now snapping to screen edges to always fill vertical space
 * Fix: [#34](../issues/34) Tasker plugin crashes when any button is pressed 
