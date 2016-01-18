@@ -39,14 +39,14 @@
 
 ## Examples
 ```
-Frame label="{widget:temperature}" {
+Frame label="Temperature {widget:temperature}" {
   Text item=Home_Temperature label="{item:temperature}"
 }
 ```
 [[images/widget-temperature.png]]
 
 ```
-Frame label="{widget:temperature}" {
+Frame label="Temperature {widget:temperature}" {
   Text item=Home_Temperature label="{item:temperature}"
   Text item=Home_Humidity label="{item:humidity}"
   Text item=Home_CO2 label="{item:air-quality}"
@@ -55,7 +55,7 @@ Frame label="{widget:temperature}" {
 [[images/widget-temperature-humidity-air.png]]
 
 ```
-Frame label="{widget:temperature}" {
+Frame label="Temperature {widget:temperature}" {
   Text item=Home_Temperature label="{item:temperature}"
   Text item=Home_Humidity label="{item:humidity}"
 }
@@ -63,7 +63,7 @@ Frame label="{widget:temperature}" {
 [[images/widget-temperature-humidity.png]]
 
 ```
-Frame label="{widget:temperature}" {
+Frame label="Temperature {widget:temperature}" {
   Text item=Home_Temperature label="{item:temperature}"
   Text item=Home_CO2 label="{item:air-quality}"
 }
