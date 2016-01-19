@@ -3,6 +3,7 @@
 
 ## Configuration
 * [[Sitemaps]]
+  * [Backdrop](Sitemaps#backdrop)
 * [[Widgets]]
   * [Clock](Clock-Widget)
   * [Clock Square](Clock-Square-Widget)
