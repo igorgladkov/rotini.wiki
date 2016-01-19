@@ -52,3 +52,28 @@ sitemap home label="Home"
 }
 ```
 [[images/screenshot-2.png]]
+
+### Backdrop
+Sitemaps support custom image background (backdrop) configuration. It is possible to define separate backdrop for each sitemap.
+
+There are 2 ways to define backdrop:
+* Using Image element with static URL
+  ```
+  sitemap backdrop label="Home"
+  {
+    Image label="{item:backdrop}" url="https://source.unsplash.com/category/nature/1600x900"
+
+    [CONFIGS]
+  }
+  ```
+* Using Text element with a String item that has backdrop URL. This allows for dynamic backdrop images.
+  ```
+  sitemap backdrop label="Home"
+  {
+    Text item=Image_Backdrop label="{item:backdrop}"
+
+    [CONFIGS]
+  }
+  ```
+
+[[images/sitemap-backdrop.png]]
