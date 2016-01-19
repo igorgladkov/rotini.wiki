@@ -56,6 +56,21 @@ sitemap home label="Home"
 ### Backdrop
 Sitemaps support custom image background (backdrop) configuration. It is possible to define separate backdrop for each sitemap.
 
+#### Sources
+There are web services that provide free image collections that are could be a great use here.
+For example, using [Unsplash](https://source.unsplash.com) service it is possible to get random backdrop images from 6 different collections:
+* buildings
+* food
+* nature
+* people
+* technology
+* objects
+
+```
+https://source.unsplash.com/category/nature/1600x900
+```
+
+#### Configuration
 There are 2 ways to define backdrop:
 * Using Image element with static URL
   ```
