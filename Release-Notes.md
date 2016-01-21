@@ -1,5 +1,8 @@
+### 0.3.21
+* New: [Backdrop](Sitemaps#backdrop)
+
 ### 0.2.20
-* New: Protected state support for all switch-like widgets ([switch](../wiki/Switch-Widget), [light-switch](../wiki/Light-Switch-Widget), [outlet](../wiki/Outlet-Widget)).
+* New: Protected state support for all switch-like widgets ([switch](Switch-Widget), [light-switch](Light-Switch-Widget), [outlet](Outlet-Widget)).
 * Fix: [#30](../issues/30) Image widget cuts off images in some layouts
 * Other bug fixes
 
