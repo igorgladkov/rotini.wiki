@@ -1,3 +1,4 @@
+* [Button](Button-Widget)
 * [Clock](Clock-Widget)
 * [Clock Square](Clock-Square-Widget)
 * [Light Switch](Light-Switch-Widget)
