@@ -5,6 +5,7 @@
 * [[Sitemaps]]
   * [Backdrop](Sitemaps#backdrop)
 * [[Widgets]]
+  * [Button](Button-Widget)
   * [Clock](Clock-Widget)
   * [Clock Square](Clock-Square-Widget)
   * [Light Switch](Light-Switch-Widget)
