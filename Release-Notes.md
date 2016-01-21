@@ -1,6 +1,6 @@
 ### 0.3.21
 * New: [Backdrop](Sitemaps#backdrop)
-* Improvement: [#43](../issues/43) Support for custom action text in button-on and button-off widgets
+* Improvement: [#43](../issues/43) Support for custom action text in [button-on](Button-Widget) and [button-off](Button-Widget) widgets
 * Fix: [#23](../issues/23) Command is not sent for some buttons and items with autoupdate: false
 * Other bug fixes
 
