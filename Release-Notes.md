@@ -1,5 +1,8 @@
 ### 0.3.21
 * New: [Backdrop](Sitemaps#backdrop)
+* Improvement: [#43](../issues/43) Support for custom action text in button-on and button-off widgets
+* Fix: [#23](../issues/23) Command is not sent for some buttons and items with autoupdate: false
+* Other bug fixes
 
 ### 0.2.20
 * New: Protected state support for all switch-like widgets ([switch](Switch-Widget), [light-switch](Light-Switch-Widget), [outlet](Outlet-Widget)).
