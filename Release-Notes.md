@@ -1,3 +1,6 @@
+### 0.3.22
+* Fix: [#51](../issues/51) Crash when using backdrop on Android 5.0
+
 ### 0.3.21
 * New: [Backdrop](Sitemaps#backdrop)
 * Improvement: [#43](../issues/43) Support for custom action text in [button-on](Button-Widget) and [button-off](Button-Widget) widgets
