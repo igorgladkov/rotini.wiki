@@ -36,6 +36,7 @@
 
 ### Additional notes
 * Condition item expects commonId from [weather binding](https://github.com/openhab/openhab/wiki/Weather-Binding). All values are supported.
+* Widget label is not required, but expected. Otherwise, default widget title will be used.
 
 ## Examples
 
