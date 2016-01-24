@@ -1,0 +1,119 @@
+## Configuration
+<dl>
+  <dt>Type</dt>
+  <dd>weather-advanced</dd>
+  <dt>Items</dt>
+  <dd>
+    <table>
+      <tr>
+        <th>Type</th>
+        <th>Element</th>
+        <th>Item</th>
+        <th>Required</th>
+      </tr>
+      <tr>
+        <td>condition</td>
+        <td>Text</td>
+        <td>String</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>temperature</td>
+        <td>Text</td>
+        <td>Number</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>precipitation</td>
+        <td>Text</td>
+        <td>Number</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>humidity</td>
+        <td>Text</td>
+        <td>Number</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>wind-speed</td>
+        <td>Text</td>
+        <td>Number</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>wind-direction</td>
+        <td>Text</td>
+        <td>String</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td>pressure</td>
+        <td>Text</td>
+        <td>Number</td>
+        <td>Yes (only for 2x2 size)</td>
+      </tr>
+      <tr>
+        <td>dewpoint</td>
+        <td>Text</td>
+        <td>Number</td>
+        <td>Yes (only for 2x2 size)</td>
+      </tr>
+      <tr>
+        <td>visibility</td>
+        <td>Text</td>
+        <td>Number</td>
+        <td>Yes (only for 2x2 size)</td>
+      </tr>
+    </table>
+  </dd>
+  <dt>Default size</dt>
+  <dd>2x1</dd>
+  <dt>Additional sizes</dt>
+  <dd>2x2</dd>
+</dl>
+
+### Additional notes
+* Condition item expects commonId from [weather binding](https://github.com/openhab/openhab/wiki/Weather-Binding). All values are supported.
+* Widget label is not required, but expected. Otherwise, default widget title will be used.
+
+## Examples
+
+##### Default size
+```
+Frame label="New York {widget:weather-advanced}" {
+  Text item=Weather_Condition label="{item:condition}"
+  Text item=Weather_Temperature label="{item:temperature}"
+  Text item=Weather_Precipitation label="{item:precipitation}"
+  Text item=Weather_Humidity label="{item:humidity}"
+  Text item=Weather_Wind_Speed label="{item:wind-speed}"
+  Text item=Weather_Wind_Direction label="{item:wind-direction}"
+}
+```
+
+##### No label
+```
+Frame label="{widget:weather-advanced}" {
+  Text item=Weather_Condition label="{item:condition}"
+  Text item=Weather_Temperature label="{item:temperature}"
+  Text item=Weather_Precipitation label="{item:precipitation}"
+  Text item=Weather_Humidity label="{item:humidity}"
+  Text item=Weather_Wind_Speed label="{item:wind-speed}"
+  Text item=Weather_Wind_Direction label="{item:wind-direction}"
+}
+```
+
+##### 2x2 size
+```
+Frame label="New York {widget:weather-advanced,size:2x2}" {
+  Text item=Weather_Condition label="{item:condition}"
+  Text item=Weather_Temperature label="{item:temperature}"
+  Text item=Weather_Precipitation label="{item:precipitation}"
+  Text item=Weather_Humidity label="{item:humidity}"
+  Text item=Weather_Wind_Speed label="{item:wind-speed}"
+  Text item=Weather_Wind_Direction label="{item:wind-direction}"
+  Text item=Weather_Dewpoint label="{item:dewpoint}"
+  Text item=Weather_Pressure label="{item:pressure}"
+  Text item=Weather_Visibility label="{item:visibility}"
+}
+```
