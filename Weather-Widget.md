@@ -47,6 +47,7 @@ Frame label="New York {widget:weather}" {
   Text item=Weather_Temperature label="{item:temperature}"
 }
 ```
+[[images/widget-weather-1.png]]
 
 ##### No label
 ```
@@ -55,6 +56,7 @@ Frame label="{widget:weather}" {
   Text item=Weather_Temperature label="{item:temperature}"
 }
 ```
+[[images/widget-weather-2.png]]
 
 ##### 1x1 size
 ```
@@ -63,6 +65,7 @@ Frame label="New York {widget:weather,size:1x1}" {
   Text item=Weather_Temperature label="{item:temperature}"
 }
 ```
+[[images/widget-weather-3.png]]
 
 ##### 3x2 size
 ```
@@ -71,3 +74,4 @@ Frame label="New York {widget:weather,size:3x2}" {
   Text item=Weather_Temperature label="{item:temperature}"
 }
 ```
+[[images/widget-weather-4.png]]
