@@ -63,6 +63,7 @@ Frame label="{widget:weather-forecast}" {
   Text item=Weather_Forecast_Day2_Temperature_Low label="{item:day2-temperature-low}"
 }
 ```
+[[images/widget-weather-forecast-1.png]]
 
 ##### Default size, today + 3 days, single temperature
 ```
@@ -77,6 +78,7 @@ Frame label="{widget:weather-forecast}" {
   Text item=Weather_Forecast_Day3_Temperature_High label="{item:day3-temperature}"
 }
 ```
+[[images/widget-weather-forecast-2.png]]
 
 ##### 3x1 size, today + 4 days
 ```
@@ -98,6 +100,7 @@ Frame label="{widget:weather-forecast}" {
   Text item=Weather_Forecast_Day4_Temperature_Low label="{item:day4-temperature-low}"
 }
 ```
+[[images/widget-weather-forecast-3.png]]
 
 ##### 3x1 size, 5 days
 ```
@@ -119,6 +122,7 @@ Frame label="{widget:weather-forecast}" {
   Text item=Weather_Forecast_Day5_Temperature_Low label="{item:day5-temperature-low}"
 }
 ```
+[[images/widget-weather-forecast-4.png]]
 
 ##### 3x1 size, today + 5 days, single temperature
 ```
@@ -137,3 +141,4 @@ Frame label="{widget:weather-forecast}" {
   Text item=Weather_Forecast_Day5_Temperature_High label="{item:day5-temperature}"
 }
 ```
+[[images/widget-weather-forecast-5.png]]
