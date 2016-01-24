@@ -48,6 +48,14 @@ Frame label="New York {widget:weather}" {
 }
 ```
 
+##### No label
+```
+Frame label="{widget:weather}" {
+  Text item=Weather_Condition label="{item:condition}"
+  Text item=Weather_Temperature label="{item:temperature}"
+}
+```
+
 ##### 1x1 size
 ```
 Frame label="New York {widget:weather,size:1x1}" {
