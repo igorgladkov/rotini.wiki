@@ -1,5 +1,5 @@
 ### 0.3.23
-* New: [Weather Forecast](Weather-Forecast-Widget) widget
+* New: [Weather Forecast](Weather-Forecast-Widget) widget [#2](../issues/2)
 * Improvement: Redesigned [Weather](Weather-Widget) and [Weather Advanced](Weather-Advanced-Widget) widgets.
   * Configuration changes:
     * Previous _weather-simple_ widgets are now _weather_ widgets
