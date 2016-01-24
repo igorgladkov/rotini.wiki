@@ -1,3 +1,12 @@
+### 0.3.23
+* New: [Weather Forecast](Weather-Forecast-Widget) widget
+* Improvement: Redesigned [Weather](Weather-Widget) and [Weather Advanced](Weather-Advanced-Widget) widgets.
+  * Configuration changes:
+    * Previous _weather-simple_ widgets are now _weather_ widgets
+    * Previous _weather_ widgets are now _weather-advanced_ widgets
+    * Some 1x2 and 1x1 have been removed, see related widget pages for details
+* Fix: [#59](../issues/59) App cannot be installed on devices without microphone
+
 ### 0.3.22
 * Fix: [#51](../issues/51) Crash when using backdrop on Android 5.0
 
