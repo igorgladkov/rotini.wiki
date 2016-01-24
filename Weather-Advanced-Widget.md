@@ -90,6 +90,7 @@ Frame label="New York {widget:weather-advanced}" {
   Text item=Weather_Wind_Direction label="{item:wind-direction}"
 }
 ```
+[[images/widget-weather-advanced-1.png]]
 
 ##### No label
 ```
@@ -102,6 +103,7 @@ Frame label="{widget:weather-advanced}" {
   Text item=Weather_Wind_Direction label="{item:wind-direction}"
 }
 ```
+[[images/widget-weather-advanced-2.png]]
 
 ##### 2x2 size
 ```
@@ -117,3 +119,4 @@ Frame label="New York {widget:weather-advanced,size:2x2}" {
   Text item=Weather_Visibility label="{item:visibility}"
 }
 ```
+[[images/widget-weather-advanced-3.png]]
