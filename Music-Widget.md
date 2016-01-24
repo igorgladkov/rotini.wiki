@@ -2,7 +2,7 @@
 <dl>
   <dt>Type</dt>
   <dd>music</dd>
-<dt>Items</dt>
+  <dt>Items</dt>
   <dd>
     <table>
       <tr>
