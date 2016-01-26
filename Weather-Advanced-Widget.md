@@ -21,7 +21,7 @@
         <td>condition-caption</td>
         <td>Text</td>
         <td>String</td>
-        <td>No (default condition text used)</td>
+        <td>No (otherwise, default condition text based on _condition_ item is used)</td>
       </tr>
       <tr>
         <td>temperature</td>
