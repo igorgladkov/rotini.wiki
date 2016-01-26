@@ -115,6 +115,7 @@ Frame label="{widget:weather-advanced}" {
 ```
 Frame label="New York {widget:weather-advanced,size:2x2}" {
   Text item=Weather_Condition label="{item:condition}"
+  Text item=Weather_Condition_Caption label="{item:condition-caption}"
   Text item=Weather_Temperature label="{item:temperature}"
   Text item=Weather_Precipitation label="{item:precipitation}"
   Text item=Weather_Humidity label="{item:humidity}"
