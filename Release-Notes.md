@@ -1,3 +1,6 @@
+### 0.3.24
+* Fix: Crash from uninitialized values in weather widgets
+
 ### 0.3.23
 * New: [Weather Forecast](Weather-Forecast-Widget) widget ([#2](../issues/2))
 * Improvement: Redesigned [Weather](Weather-Widget) and [Weather Advanced](Weather-Advanced-Widget) widgets.
