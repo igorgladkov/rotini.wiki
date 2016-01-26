@@ -18,6 +18,12 @@
         <td>Yes</td>
       </tr>
       <tr>
+        <td>condition-caption</td>
+        <td>Text</td>
+        <td>String</td>
+        <td>No (default condition text used)</td>
+      </tr>
+      <tr>
         <td>temperature</td>
         <td>Text</td>
         <td>Number</td>
