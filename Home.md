@@ -12,4 +12,5 @@ The project is currently in closed beta stage. To try it out now - follow these 
 #### Configuration
 * [[Sitemaps]]
 * [[Widgets]]
-* [[Icons]]
+* [[Widget Sizes]]
+* [[Widget Icons]]
