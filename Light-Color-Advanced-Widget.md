@@ -61,6 +61,9 @@
   <dd>None</dd>
 </dl>
 
+### Additional notes
+* Presets are defined with HSB color values
+
 ## Examples
 
 ##### Default presets
