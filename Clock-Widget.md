@@ -11,11 +11,11 @@
 </dl>
 
 ## Examples
-```json
+```
 Frame label="{widget:clock}"
 ```
 [[images/widget-clock.png]]
 
-```json
+```
 Frame label="{widget:clock,size:3x2}"
 ```
