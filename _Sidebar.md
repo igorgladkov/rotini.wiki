@@ -20,4 +20,4 @@
   * [Weather Advanced](Weather-Advanced-Widget)
   * [Weather Forecast](Weather-Forecast-Widget)
 * [Widget Sizes](Widget-Sizes)
-* [[Icons]]
+* [Widget Icons](Widget-Icons)
