@@ -1,6 +1,6 @@
 ### 0.3.25
 * New: [Light Color Advanced](Light-Color-Advanced-Widget) widget
-* New: Full icon support ([details](Widget-Icons))
+* New: Full icon support ([list of icons](Widget-Icons))
 * Fix: Icon related bugs
 
 ### 0.3.24
