@@ -1,5 +1,5 @@
 ## [[Home]]
-* [Release Notes](Release-Notes)
+* [[Release Notes]]
 
 ## Configuration
 * [[Sitemaps]]
@@ -19,5 +19,5 @@
   * [Weather](Weather-Widget)
   * [Weather Advanced](Weather-Advanced-Widget)
   * [Weather Forecast](Weather-Forecast-Widget)
-* [Widget Sizes](Widget-Sizes)
-* [Widget Icons](Widget-Icons)
+* [[Widget Sizes]]
+* [[Widget Icons]]
