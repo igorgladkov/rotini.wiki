@@ -63,6 +63,7 @@
 
 ### Additional notes
 * Presets are defined with HSB color values
+* Ability to edit presets from the app will be coming in the future
 
 ## Examples
 
