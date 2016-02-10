@@ -33,7 +33,7 @@
         <td>cover</td>
         <td>Text</td>
         <td>String</td>
-        <td>No</td>
+        <td>No (use only for custom images)</td>
       </tr>
       <tr>
         <td>play-pause</td>
