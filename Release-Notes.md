@@ -1,3 +1,10 @@
+### 0.3.26
+* New: Support for self-signed certificates ([#68](../issues/68))
+* Improvement: Support for client-side album cover updates in Music widget (_cover_ item is still supported as before)
+* Improvement: Ability to specify separate portrait and landscape backdrop images ([#55](../issues/55))
+* Improvement: Secure HTTP server setup uses 443 port by default, unless specified explicitly
+* Fix: Item missing error in Light Color Advanced widget when using a group item ([#71](../issues/71))
+
 ### 0.3.25
 * New: [Light Color Advanced](Light-Color-Advanced-Widget) widget
 * New: Full icon support ([list of icons](Widget-Icons))
