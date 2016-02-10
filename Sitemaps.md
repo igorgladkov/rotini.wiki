@@ -54,7 +54,7 @@ sitemap home label="Home"
 [[images/screenshot-2.png]]
 
 ### Backdrop
-Sitemaps support custom image background (backdrop) configuration. It is possible to define separate backdrop for each sitemap.
+Sitemaps support custom image background configuration aka backdrop. It is possible to define separate backdrop for each sitemap and orientation.
 
 #### Sources
 There are web services that provide free image collections that are could be a great use here.
@@ -86,6 +86,17 @@ There are 2 ways to define backdrop:
   sitemap backdrop label="Home"
   {
     Text item=Image_Backdrop label="{item:backdrop}"
+
+    [CONFIGS]
+  }
+  ```
+
+To specify backdrop for specific orientation use either _backdrop-landscape_ or _backdrop-portrait_ item.
+  ```
+  sitemap backdrop label="Home"
+  {
+    Image label="{item:backdrop-landscape}" url="https://source.unsplash.com/category/nature/1600x900"
+    Image label="{item:backdrop-portrait}" url="https://source.unsplash.com/category/nature/900x1600"
 
     [CONFIGS]
   }
