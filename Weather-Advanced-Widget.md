@@ -51,7 +51,7 @@
         <td>wind-direction</td>
         <td>Text</td>
         <td>String</td>
-        <td>Yes</td>
+        <td>No</td>
       </tr>
       <tr>
         <td>pressure</td>
