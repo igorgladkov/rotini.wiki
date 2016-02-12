@@ -1,9 +1,13 @@
+### 0.3.27
+* Improvement: Ability to set units in [Weather Advanced](Weather-Advanced-Widget) widget
+* Improvement: Wind direction item is now optional in [Weather Advanced](Weather-Advanced-Widget) widget [#64](../issues/64)
+
 ### 0.3.26
-* New: [#68](../issues/68) Support for self-signed certificates
+* New: Support for self-signed certificates [#68](../issues/68)
 * Improvement: Support for client-side album cover updates in [Music](Music-Widget) widget (_cover_ item is still supported as before)
-* Improvement: [#55](../issues/55) Ability to specify separate portrait and landscape [backdrop images](Sitemaps#backdrop)
+* Improvement: Ability to specify separate portrait and landscape [backdrop images](Sitemaps#backdrop) [#55](../issues/55)
 * Improvement: Secure HTTP server setup uses 443 port by default, unless specified explicitly
-* Fix: [#71](../issues/71) Item missing error in [Light Color Advanced](Light-Color-Advanced-Widget) widget when using a group item
+* Fix: Item missing error in [Light Color Advanced](Light-Color-Advanced-Widget) widget when using a group item [#71](../issues/71)
 
 ### 0.3.25
 * New: [Light Color Advanced](Light-Color-Advanced-Widget) widget
