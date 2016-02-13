@@ -120,7 +120,7 @@ Frame label="New York {widget:weather-advanced}" {
 ```
 [[images/widget-weather-advanced-1.png]]
 
-##### No label
+##### No label, no wind direction
 ```
 Frame label="{widget:weather-advanced}" {
   Text item=Weather_Condition label="{item:condition}"
@@ -128,12 +128,11 @@ Frame label="{widget:weather-advanced}" {
   Text item=Weather_Precipitation label="{item:precipitation}"
   Text item=Weather_Humidity label="{item:humidity}"
   Text item=Weather_Wind_Speed label="{item:wind-speed}"
-  Text item=Weather_Wind_Direction label="{item:wind-direction}"
 }
 ```
 [[images/widget-weather-advanced-2.png]]
 
-##### 2x2 size
+##### 2x2 size, default units
 ```
 Frame label="New York {widget:weather-advanced,size:2x2}" {
   Text item=Weather_Condition label="{item:condition}"
@@ -149,3 +148,19 @@ Frame label="New York {widget:weather-advanced,size:2x2}" {
 }
 ```
 [[images/widget-weather-advanced-3.png]]
+
+##### 2x2 size, custom units
+```
+Frame label="New York {widget:weather-advanced,size:2x2}" {
+  Text item=Weather_Condition label="{item:condition}"
+  Text item=Weather_Condition_Caption label="{item:condition-caption}"
+  Text item=Weather_Temperature label="{item:temperature}"
+  Text item=Weather_Precipitation label="{item:precipitation}"
+  Text item=Weather_Humidity label="{item:humidity}"
+  Text item=Weather_Wind_Speed label="{item:wind-speed,unit:mph}"
+  Text item=Weather_Dewpoint label="{item:dewpoint}"
+  Text item=Weather_Pressure label="{item:pressure,unit:in}"
+  Text item=Weather_Visibility label="{item:visibility,unit:mi}"
+}
+```
+[[images/widget-weather-advanced-4.png]]
