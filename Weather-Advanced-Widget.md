@@ -10,66 +10,77 @@
         <th>Element</th>
         <th>Item</th>
         <th>Required</th>
+        <th>Units</th>
       </tr>
       <tr>
         <td>condition</td>
         <td>Text</td>
         <td>String</td>
         <td>Yes</td>
+        <td></td>
       </tr>
       <tr>
         <td>condition-caption</td>
         <td>Text</td>
         <td>String</td>
-        <td>No (otherwise, default condition text based on <i>condition</i> item is used)</td>
+        <td>No</td>
+        <td></td>
       </tr>
       <tr>
         <td>temperature</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes</td>
+        <td></td>
       </tr>
       <tr>
         <td>precipitation</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes</td>
+        <td></td>
       </tr>
       <tr>
         <td>humidity</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes</td>
+        <td></td>
       </tr>
       <tr>
         <td>wind-speed</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes</td>
+        <td>kph (default), mph, mps</td>
       </tr>
       <tr>
         <td>wind-direction</td>
         <td>Text</td>
         <td>String</td>
         <td>No</td>
+        <td></td>
       </tr>
       <tr>
         <td>pressure</td>
         <td>Text</td>
         <td>Number</td>
-        <td>Yes (only for 2x2 size)</td>
+        <td>Yes, only 2x2 size</td>
+        <td>mb (default), in</td>
       </tr>
       <tr>
         <td>dewpoint</td>
         <td>Text</td>
         <td>Number</td>
-        <td>Yes (only for 2x2 size)</td>
+        <td>Yes, only 2x2 size</td>
+        <td></td>
       </tr>
       <tr>
         <td>visibility</td>
         <td>Text</td>
         <td>Number</td>
-        <td>Yes (only for 2x2 size)</td>
+        <td>Yes, only 2x2 size</td>
+        <td>km (default), mi</td>
       </tr>
     </table>
   </dd>
@@ -81,6 +92,7 @@
 
 ### Additional notes
 * Condition item expects commonId from [weather binding](https://github.com/openhab/openhab/wiki/Weather-Binding). All values are supported.
+* If <i>condition-caption</i> is not specified, default condition text based on <i>condition</i> item is used
 * Widget label is not required, but expected. Otherwise, default widget title will be used.
 
 ## Examples
