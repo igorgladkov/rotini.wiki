@@ -64,7 +64,7 @@
 ### Additional notes
 * Presets are defined with HSB color values
 * Ability to edit presets from the app will be coming in the future
-* Color item used in this widget should not be persisted with rrd4j (see: #35)
+* Color item used in this widget should not be persisted with rrd4j (see: [#35](../issues/35))
 
 ## Examples
 
