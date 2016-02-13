@@ -23,6 +23,9 @@
   <dd>None</dd>
 </dl>
 
+### Additional notes
+* Color item used in this widget should not be persisted with rrd4j (see: [#35](../issues/35))
+
 ## Examples
 ```
 Frame label="Living Room {widget:light-color}" {
