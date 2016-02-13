@@ -12,75 +12,85 @@
         <th>Required</th>
         <th>Units</th>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>condition</td>
         <td>Text</td>
         <td>String</td>
         <td>Yes</td>
         <td></td>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>condition-caption</td>
         <td>Text</td>
         <td>String</td>
         <td>No</td>
         <td></td>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>temperature</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes</td>
         <td></td>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>precipitation</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes</td>
         <td></td>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>humidity</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes</td>
         <td></td>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>wind-speed</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes</td>
-        <td>kph (default), mph, mps</td>
+        <td>
+          kph (default)<br />
+          mph<br />
+          mps
+        </td>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>wind-direction</td>
         <td>Text</td>
         <td>String</td>
         <td>No</td>
         <td></td>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>pressure</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes, only 2x2 size</td>
-        <td>mb (default), in</td>
+        <td>
+          mb (default)<br />
+          in
+        </td>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>dewpoint</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes, only 2x2 size</td>
         <td></td>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>visibility</td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes, only 2x2 size</td>
-        <td>km (default), mi</td>
+        <td>
+          km (default)<br />
+          mi
+        </td>
       </tr>
     </table>
   </dd>
