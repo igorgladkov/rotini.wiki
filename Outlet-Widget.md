@@ -6,14 +6,25 @@
   <dd>
     <table>
       <tr>
+        <th>Type</th>
         <th>Element</th>
         <th>Item</th>
         <th>Required</th>
       </tr>
       <tr>
+        <td><i>default</i></td>
         <td>Switch</td>
         <td>Switch</td>
         <td>Yes</td>
+      </tr>
+      <tr>
+        <td>pin</td>
+        <td>Text</td>
+        <td>String</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td colspan="4">additional info about [[Widget PIN Security]]</td>
       </tr>
     </table>
   </dd>
@@ -52,3 +63,11 @@ Frame label="Router Outlet {widget:outlet,protected:true}" {
 ```
 [[images/widget-outlet-on.png]]
 [[images/widget-switch-cancel.png]]
+
+##### PIN secured
+```
+Frame label="Router {widget:switch}" icon="outlet" {
+  Switch item=Outlet_Router
+  Text label="{item:pin} [A6xnQhbz4Vx2HuGl4lXwZ5U2I8iziLRFnhP5eNfIRvQ]"
+}
+```
