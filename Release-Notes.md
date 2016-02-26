@@ -1,3 +1,7 @@
+### 0.3.28
+- New: PIN secured sitemaps ([details](Sitemaps#pin-security))
+- New: PIN secured widgets: [Button](Button-Widget), [Switch](Switch-Widget), [Light Switch](Light-Switch-Widget), [Outlet](Outlet-Widget)
+
 ### 0.3.27
 * Improvement: Ability to set units in [Weather Advanced](Weather-Advanced-Widget) widget
 * Improvement: Wind direction item is now optional in [Weather Advanced](Weather-Advanced-Widget) widget [#64](../issues/64)
