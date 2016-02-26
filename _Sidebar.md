@@ -4,6 +4,7 @@
 ## Configuration
 * [[Sitemaps]]
   * [Backdrop](Sitemaps#backdrop)
+  * [PIN Security](Sitemaps#pin-security)
 * [[Widgets]]
   * [Button](Button-Widget)
   * [Clock](Clock-Widget)
