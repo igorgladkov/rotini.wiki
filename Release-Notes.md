@@ -1,5 +1,5 @@
 ### 0.3.28
-- New: PIN secured sitemaps ([details](Sitemaps#pin-security))
+- New: PIN secured [sitemaps](Sitemaps#pin-security)
 - New: PIN secured widgets: [Button](Button-Widget), [Switch](Switch-Widget), [Light Switch](Light-Switch-Widget), [Outlet](Outlet-Widget)
 
 ### 0.3.27
