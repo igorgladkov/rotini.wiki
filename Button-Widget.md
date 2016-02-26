@@ -8,16 +8,29 @@
   <dt>Items</dt>
   <dd>
     <table>
+    <table>
       <tr>
+        <th>Type</th>
         <th>Element</th>
         <th>Item</th>
         <th>Required</th>
       </tr>
       <tr>
+        <td><i>default</i></td>
         <td>Switch</td>
         <td>Switch</td>
         <td>Yes</td>
       </tr>
+      <tr>
+        <td>pin</td>
+        <td>Text</td>
+        <td>String</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td colspan="4">additional info about [[Widget PIN Security]]</td>
+      </tr>
+    </table>
     </table>
   </dd>
   <dt>Default size</dt>
@@ -48,5 +61,13 @@ Frame label="Living Room {widget:button-on}" {
 ```
 Frame label="{widget:button-off}" {
   Switch item=Switch_TV label="[Switch off TV]"
+}
+```
+
+##### PIN secured
+```
+Frame label="All Lights {widget:button-off}" {
+  Switch item=Lights
+  Text label="{item:pin} [A6xnQhbz4Vx2HuGl4lXwZ5U2I8iziLRFnhP5eNfIRvQ]"
 }
 ```
