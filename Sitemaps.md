@@ -53,6 +53,42 @@ sitemap home label="Home"
 ```
 [[images/screenshot-2.png]]
 
+### PIN Security
+An access to a sitemap through UI can be secured by a PIN, which is supplied by server configuration. This is not intended to provide security against access to a server, rather a reasonable way to prevent easy access to certain parts of the application.
+
+PIN code is configured in a sitemap using sha-256 base64 hash of the PIN code. Hash can be generated in many ways such as this online [hash generator](http://approsto.com/sha-generator).
+The client will hash PIN code provided by a user and compare it against master PIN code from the server without transmitting raw PIN code. This ensures that PIN code is never sent in clear text.
+
+After sitemap is unlocked it will stay that way until either of the following:
+* app is closed
+* user navigates to different sitemap
+* 5 minutes has passed
+
+Below is an example of a sitemap secured by PIN 1234:
+```
+sitemap secured label="Secured"
+{
+  Text label="{item:pin} [A6xnQhbz4Vx2HuGl4lXwZ5U2I8iziLRFnhP5eNfIRvQ]"
+
+  Text label="Lights" {
+    [CONFIG]
+  }
+}
+```
+
+PIN can also be configured through an item:
+```
+sitemap secured label="Secured"
+{
+  Text item=Pin_Hash label="{item:pin}"
+
+  Text label="Lights" {
+    [CONFIG]
+  }
+}
+```
+[[images/sitemap-pin.png]]
+
 ### Backdrop
 Sitemaps support custom image background configuration aka backdrop. It is possible to define separate backdrop for each sitemap and orientation.
 
