@@ -147,7 +147,7 @@ Frame label="New York {widget:weather-advanced,size:2x2}" {
   Text item=Weather_Visibility label="{item:visibility}"
 }
 ```
-[[images/widget-weather-advanced-3.png]]
+[[images/widget-weather-advanced-4.png]]
 
 ##### 2x2 size, custom units
 ```
@@ -163,4 +163,4 @@ Frame label="New York {widget:weather-advanced,size:2x2}" {
   Text item=Weather_Visibility label="{item:visibility,unit:mi}"
 }
 ```
-[[images/widget-weather-advanced-4.png]]
+[[images/widget-weather-advanced-3.png]]
