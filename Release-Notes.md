@@ -1,3 +1,6 @@
+### 0.4.31
+- New: OpenHAB 2.0 support (early release)
+
 ### 0.3.28
 - New: PIN secured [sitemaps](Sitemaps#pin-security)
 - New: PIN secured widgets: [Button](Button-Widget), [Switch](Switch-Widget), [Light Switch](Light-Switch-Widget), [Outlet](Outlet-Widget)
