@@ -36,10 +36,16 @@
         <td>No (use only for custom images)</td>
       </tr>
       <tr>
+        <td>control</td>
+        <td>Group</td>
+        <td>Player</td>
+        <td>Yes (OpenHAB 2)</td>
+      </tr>
+      <tr>
         <td>play-pause</td>
         <td>Switch</td>
         <td>Switch</td>
-        <td>Yes</td>
+        <td>Yes (OpenHAB 1)</td>
       </tr>
       <tr>
         <td>skip-next</td>
@@ -81,30 +87,32 @@
 </dl>
 
 ## Examples
+
+##### Default size, custom cover
 ```
 Frame label="{widget:music,size:fill}" {
-  Text item=Sonos_Track label="{item:track}"
-  Text item=Sonos_Album label="{item:album}"
-  Text item=Sonos_Artist label="{item:artist}"
-  Text item=Sonos_Cover label="{item:cover}"
-  Switch item=Sonos_Play_Pause label="{item:play-pause}"
-  Switch item=Sonos_Skip_Next label="{item:skip-next}"
-  Switch item=Sonos_Skip_Previous label="{item:skip-previous}"
-  Setpoint item=Sonos_Volume label="{item:volume}"
-  Switch item=Sonos_Mute label="{item:mute}"
+  Text item=Music_Track label="{item:track}"
+  Text item=Music_Album label="{item:album}"
+  Text item=Music_Artist label="{item:artist}"
+  Text item=Music_Cover label="{item:cover}"
+  Switch item=Music_Play_Pause label="{item:play-pause}"
+  Switch item=Music_Skip_Next label="{item:skip-next}"
+  Switch item=Music_Skip_Previous label="{item:skip-previous}"
+  Setpoint item=Music_Volume label="{item:volume}"
+  Switch item=Music_Mute label="{item:mute}"
 }
 ```
 [[images/widget-music-fill.png]]
 
+##### 2x1 size, using _control_ item
 ```
 Frame label="{widget:music,size:2x1}" {
-  Text item=Sonos_Track label="{item:track}"
-  Text item=Sonos_Album label="{item:album}"
-  Text item=Sonos_Artist label="{item:artist}"
-  Switch item=Sonos_Play_Pause label="{item:play-pause}"
-  Switch item=Sonos_Skip_Next label="{item:skip-next}"
-  Setpoint item=Sonos_Volume label="{item:volume}"
-  Switch item=Sonos_Mute label="{item:mute}"
+  Text item=Music_Track label="{item:track}"
+  Text item=Music_Album label="{item:album}"
+  Text item=Music_Artist label="{item:artist}"
+  Group item=Music_Control label="{item:control}"
+  Setpoint item=Music_Volume label="{item:volume}"
+  Switch item=Music_Mute label="{item:mute}"
 }
 ```
 [[images/widget-music-2x1.png]]
