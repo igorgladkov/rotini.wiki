@@ -1,3 +1,9 @@
+### 0.4.33
+- New: Support for Player item configuration in Music widget [#82](../issues/82)
+
+### 0.4.32
+- Bug fixes
+
 ### 0.4.31
 - New: OpenHAB 2.0 support (early release)
 
