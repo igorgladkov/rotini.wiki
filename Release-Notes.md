@@ -1,3 +1,6 @@
+### 0.4.34
+- Bug fixes
+
 ### 0.4.33
 - New: Support for Player item configuration in Music widget [#82](../issues/82)
 
