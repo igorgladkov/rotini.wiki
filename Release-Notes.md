@@ -1,3 +1,6 @@
+### 0.4.35
+- Bug fixes
+
 ### 0.4.34
 - Bug fixes
 
