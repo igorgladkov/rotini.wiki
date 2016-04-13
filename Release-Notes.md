@@ -1,3 +1,8 @@
+### 0.4.36
+- Improvement: Slight design tweaks for some widgets
+- Fix: Broken state for few widgets in OH2 when state is undefined [#85](../issues/85)
+- Other bug fixes
+
 ### 0.4.35
 - Bug fixes
 
