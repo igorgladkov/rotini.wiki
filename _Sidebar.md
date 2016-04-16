@@ -26,4 +26,5 @@
   * [Weather Forecast](Weather-Forecast-Widget)
 * [[Widget Sizes]]
 * [[Widget Icons]]
+* [[Widget Units]]
 * [[Widget PIN Security]]
