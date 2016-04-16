@@ -14,4 +14,5 @@ The project is currently in closed beta stage. To try it out now - follow these 
 * [[Widgets]]
 * [[Widget Sizes]]
 * [[Widget Icons]]
+* [[Widget Units]]
 * [[Widget PIN Security]]
