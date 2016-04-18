@@ -9,6 +9,8 @@
   * [Button](Button-Widget)
   * [Clock](Clock-Widget)
   * [Clock Square](Clock-Square-Widget)
+  * [Energy](Energy-Widget)
+  * [Gauge](Gauge-Widget)
   * [Light Switch](Light-Switch-Widget)
   * [Light Dimmer](Light-Dimmer-Widget)
   * [Light Color](Light-Color-Widget)
@@ -24,6 +26,7 @@
   * [Weather](Weather-Widget)
   * [Weather Advanced](Weather-Advanced-Widget)
   * [Weather Forecast](Weather-Forecast-Widget)
+  * [Weight](Weight-Widget)
 * [[Widget Sizes]]
 * [[Widget Icons]]
 * [[Widget Units]]
