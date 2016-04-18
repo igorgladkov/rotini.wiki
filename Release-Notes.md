@@ -1,3 +1,10 @@
+### 0.4.37
+- New: [[Energy Widget]]
+- New: [[Weight Widget]]
+- New: [[Gauge Widget]]
+- Fix: Crash when switch widget configuration is missing an icon [#94](../issues/94)
+- Other bug fixes
+
 ### 0.4.36
 - Improvement: Slight design tweaks for some widgets
 - Fix: Broken state for few widgets in OH2 when state is undefined [#85](../issues/85)
