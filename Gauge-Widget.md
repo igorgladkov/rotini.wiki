@@ -18,8 +18,8 @@
         <td>Number</td>
         <td>Yes</td>
         <td>
-          <a href="Widget-Units">unit</a>: any<br />
-          max: number
+          <a href="Widget-Units">unit</a>: <i>any</i><br />
+          max: <i>number</i>
         </td>
       </tr>
     </table>
