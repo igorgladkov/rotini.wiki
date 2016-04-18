@@ -10,14 +10,17 @@
         <th>Element</th>
         <th>Item</th>
         <th>Required</th>
-        <th><a href="Widget-Units">Units</a></th>
+        <th>Config</th>
       </tr>
-      <tr>
+      <tr valign="top">
         <td><i>default</i></td>
         <td>Text</td>
         <td>Number</td>
         <td>Yes</td>
-        <td>W, V, A, mA</td>
+        <td>
+          <a href="Widget-Units">unit</a>: W, V, A, mA<br />
+          max: <i>number</i>
+        </td>
       </tr>
     </table>
   </dd>
