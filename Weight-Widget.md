@@ -19,7 +19,7 @@
         <td>Yes</td>
         <td>
           <a href="Widget-Units">unit</a>: g, kg, lb, oz<br />
-          max: number
+          max: <i>number</i>
         </td>
       </tr>
     </table>
