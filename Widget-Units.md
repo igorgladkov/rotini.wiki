@@ -1,28 +1,38 @@
-#### Available units
 <table>
   <tr>
+    <th>Category</th>
     <th>Config</th>
     <th>Unit</th>
   </tr>
   <tr>
-    <td>kph</td>
-    <td>kilometer per hour</td>
+    <td rowspan="4">Time</td>
+    <td>s</td>
+    <td>second</td>
   </tr>
   <tr>
-    <td>mph</td>
-    <td>mile per hour</td>
+    <td>min</td>
+    <td>minute</td>
   </tr>
   <tr>
-    <td>mps</td>
-    <td>mile per second</td>
+    <td>h</td>
+    <td>hour</td>
   </tr>
   <tr>
-    <td>fps</td>
-    <td>foot per hour</td>
+    <td>d</td>
+    <td>day</td>
   </tr>
   <tr>
+    <td rowspan="8">Length / distance</td>
     <td>in</td>
     <td>inch</td>
+  </tr>
+  <tr>
+    <td>ft</td>
+    <td>foot</td>
+  </tr>
+  <tr>
+    <td>yd</td>
+    <td>yard</td>
   </tr>
   <tr>
     <td>mi</td>
@@ -45,6 +55,11 @@
     <td>kilometer</td>
   </tr>
   <tr>
+    <td rowspan="7">Weight / mass</td>
+    <td>mg</td>
+    <td>milligram</td>
+  </tr>
+  <tr>
     <td>g</td>
     <td>gram</td>
   </tr>
@@ -53,14 +68,48 @@
     <td>kilogram</td>
   </tr>
   <tr>
-    <td>lb</td>
-    <td>pound</td>
+    <td>t</td>
+    <td>ton</td>
   </tr>
   <tr>
     <td>oz</td>
     <td>ounce</td>
   </tr>
   <tr>
+    <td>lb</td>
+    <td>pound</td>
+  </tr>
+  <tr>
+    <td>st</td>
+    <td>stone</td>
+  </tr>
+  <tr>
+    <td rowspan="6">Volume</td>
+    <td>mL</td>
+    <td>milliliter</td>
+  </tr>
+  <tr>
+    <td>L</td>
+    <td>liter</td>
+  </tr>
+  <tr>
+    <td>cup</td>
+    <td>cup</td>
+  </tr>
+  <tr>
+    <td>qt</td>
+    <td>quart</td>
+  </tr>
+  <tr>
+    <td>pt</td>
+    <td>pint</td>
+  </tr>
+  <tr>
+    <td>gal</td>
+    <td>gallon</td>
+  </tr>
+  <tr>
+    <td rowspan="9">Energy / power</td>
     <td>V</td>
     <td>volt</td>
   </tr>
@@ -81,20 +130,165 @@
     <td>kilowatt</td>
   </tr>
   <tr>
+    <td>Wh</td>
+    <td>watt-hour</td>
+  </tr>
+  <tr>
+    <td>kWh</td>
+    <td>kilowatt-hour</td>
+  </tr>
+  <tr>
+    <td>PF</td>
+    <td>power factor</td>
+  </tr>
+  <tr>
+    <td>J</td>
+    <td>joule</td>
+  </tr>
+  <tr>
+    <td rowspan="5">Speed</td>
+    <td>kph</td>
+    <td>kilometer per hour</td>
+  </tr>
+  <tr>
+    <td>mph</td>
+    <td>mile per hour</td>
+  </tr>
+  <tr>
+    <td>mps</td>
+    <td>mile per second</td>
+  </tr>
+  <tr>
+    <td>fps</td>
+    <td>foot per hour</td>
+  </tr>
+  <tr>
+    <td>kn</td>
+    <td>knot</td>
+  </tr>
+  <tr>
+    <td rowspan="6">Storage</td>
+    <td>B</td>
+    <td>byte</td>
+  </tr>
+  <tr>
+    <td>KB</td>
+    <td>kilobyte</td>
+  </tr>
+  <tr>
+    <td>MB</td>
+    <td>megabyte</td>
+  </tr>
+  <tr>
+    <td>GB</td>
+    <td>gigabyte</td>
+  </tr>
+  <tr>
+    <td>TB</td>
+    <td>terabyte</td>
+  </tr>
+  <tr>
+    <td>PB</td>
+    <td>petabyte</td>
+  </tr>
+  <tr>
+    <td rowspan="4">Data rate</td>
+    <td>bps</td>
+    <td>bits per second</td>
+  </tr>
+  <tr>
+    <td>Kbps</td>
+    <td>kilobits per second</td>
+  </tr>
+  <tr>
+    <td>Mbps</td>
+    <td>megabits per second</td>
+  </tr>
+  <tr>
+    <td>Gbps</td>
+    <td>gigabits per second</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Flow rate by mass</td>
+    <td>kg/s</td>
+    <td>kilograms per second</td>
+  </tr>
+  <tr>
+    <td>lb/s</td>
+    <td>pounds per second</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Flow rate by volume</td>
+    <td>gal/min</td>
+    <td>gallons per minute</td>
+  </tr>
+  <tr>
+    <td>L/min</td>
+    <td>liters per minute</td>
+  </tr>
+  <tr>
+    <td rowspan="1">Fuel economy</td>
+    <td>mpg</td>
+    <td>miles per gallon</td>
+  </tr>
+  <tr>
+    <td rowspan="5">Sound</td>
+    <td>dB</td>
+    <td>decibel</td>
+  </tr>
+  <tr>
     <td>Hz</td>
     <td>hertz</td>
+  </tr>
+  <tr>
+    <td>kHz</td>
+    <td>kilohertz</td>
+  </tr>
+  <tr>
+    <td>MHz</td>
+    <td>megahertz</td>
+  </tr>
+  <tr>
+    <td>GHz</td>
+    <td>gigahertz</td>
+  </tr>
+  <tr>
+    <td rowspan="5">Pressure</td>
+    <td>Pa</td>
+    <td>pascal</td>
   </tr>
   <tr>
     <td>mb</td>
     <td>millibar</td>
   </tr>
   <tr>
+    <td>bar</td>
+    <td>bar</td>
+  </tr>
+  <tr>
+    <td>psi</td>
+    <td>PSI</td>
+  </tr>
+  <tr>
+    <td>atm</td>
+    <td>atmosphere</td>
+  </tr>
+  <tr>
+    <td rowspan="5">Miscellaneous</td>
     <td>lm</td>
     <td>lumen</td>
   </tr>
   <tr>
     <td>lx</td>
     <td>lux</td>
+  </tr>
+  <tr>
+    <td>cal</td>
+    <td>calorie</td>
+  </tr>
+  <tr>
+    <td>deg</td>
+    <td>degree</td>
   </tr>
   <tr>
     <td>%</td>
