@@ -1,3 +1,7 @@
+### 0.4.38
+- Improvement: Over 40 [new icons](Widget-Icons)
+- Improvement: Additional [measurement units](Widget-Units)
+
 ### 0.4.37
 - New: [[Energy Widget]]
 - New: [[Weight Widget]]
