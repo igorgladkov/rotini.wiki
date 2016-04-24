@@ -36,11 +36,11 @@
     </table>
   </dd>
   <dt>Default size</dt>
-  <dd>2x2</dd>
+  <dd>2x3</dd>
   <dt>Additional sizes</dt>
   <dd>
     fill<br />
-    2x3<br />
+    2x2<br />
     3x2<br />
     3x3
   </dd>
