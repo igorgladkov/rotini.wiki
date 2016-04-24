@@ -60,6 +60,18 @@ Frame label="{widget:calendar}" {
   Text item=Calendar_Igor_Place3 label="{item:event3-location}"
   Text item=Calendar_Igor_Start_Time3 label="{item:event3-start-time}"
   Text item=Calendar_Igor_End_Time3 label="{item:event3-end-time}"
+  Text item=Calendar_Igor_Event4 label="{item:event4-title}"
+  Text item=Calendar_Igor_Place4 label="{item:event4-location}"
+  Text item=Calendar_Igor_Start_Time4 label="{item:event4-start-time}"
+  Text item=Calendar_Igor_End_Time4 label="{item:event4-end-time}"
+  Text item=Calendar_Igor_Event5 label="{item:event5-title}"
+  Text item=Calendar_Igor_Place5 label="{item:event5-location}"
+  Text item=Calendar_Igor_Start_Time5 label="{item:event5-start-time}"
+  Text item=Calendar_Igor_End_Time5 label="{item:event5-end-time}"
+  Text item=Calendar_Igor_Event6 label="{item:event6-title}"
+  Text item=Calendar_Igor_Place6 label="{item:event6-location}"
+  Text item=Calendar_Igor_Start_Time6 label="{item:event6-start-time}"
+  Text item=Calendar_Igor_End_Time6 label="{item:event6-end-time}"
 }
 ```
 [[images/widget-calendar-1.png]]
