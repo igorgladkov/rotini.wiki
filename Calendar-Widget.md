@@ -1,0 +1,65 @@
+## Configuration
+<dl>
+  <dt>Type</dt>
+  <dd>calendar</dd>
+  <dt>Items</dt>
+  <dd>
+    <table>
+      <tr>
+        <th>Type</th>
+        <th>Element</th>
+        <th>Item</th>
+      </tr>
+      <tr>
+        <td>event1-title</td>
+        <td>Text</td>
+        <td>String</td>
+      </tr>
+      <tr>
+        <td>event1-location</td>
+        <td>Text</td>
+        <td>String</td>
+      </tr>
+      <tr>
+        <td>event1-start-time</td>
+        <td>Text</td>
+        <td>DateTime</td>
+      </tr>
+      <tr>
+        <td>event1-end-time</td>
+        <td>Text</td>
+        <td>DateTime</td>
+      </tr>
+      <tr>
+        <td colspan="3">the same for all other events (event1, event2, and so on)</td>
+      </tr>
+    </table>
+  </dd>
+  <dt>Default size</dt>
+  <dd>2x2</dd>
+  <dt>Additional sizes</dt>
+  <dd>
+    fill<br />
+    2x3<br />
+    3x2<br />
+    3x3
+  </dd>
+</dl>
+
+## Examples
+```
+Frame label="{widget:calendar}" {
+  Text item=Calendar_Igor_Event1 label="{item:event1-title}"
+  Text item=Calendar_Igor_Place1 label="{item:event1-location}"
+  Text item=Calendar_Igor_Start_Time1 label="{item:event1-start-time}"
+  Text item=Calendar_Igor_End_Time1 label="{item:event1-end-time}"
+  Text item=Calendar_Igor_Event2 label="{item:event2-title}"
+  Text item=Calendar_Igor_Place2 label="{item:event2-location}"
+  Text item=Calendar_Igor_Start_Time2 label="{item:event2-start-time}"
+  Text item=Calendar_Igor_End_Time2 label="{item:event2-end-time}"
+  Text item=Calendar_Igor_Event3 label="{item:event3-title}"
+  Text item=Calendar_Igor_Place3 label="{item:event3-location}"
+  Text item=Calendar_Igor_Start_Time3 label="{item:event3-start-time}"
+  Text item=Calendar_Igor_End_Time3 label="{item:event3-end-time}"
+}
+```
