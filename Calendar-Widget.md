@@ -39,7 +39,6 @@
   <dd>2x3</dd>
   <dt>Additional sizes</dt>
   <dd>
-    fill<br />
     2x2<br />
     3x2<br />
     3x3
