@@ -62,3 +62,4 @@ Frame label="{widget:calendar}" {
   Text item=Calendar_Igor_End_Time3 label="{item:event3-end-time}"
 }
 ```
+[[images/widget-calendar-1.png]]
