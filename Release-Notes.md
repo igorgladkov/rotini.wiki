@@ -1,3 +1,7 @@
+### 0.4.39
+- New: [[Calendar Widget]] (early release)
+- Fix: Invalid widget error when using derived measurement units in Gauge widget
+
 ### 0.4.38
 - Improvement: Over 40 [new icons](Widget-Icons)
 - Improvement: Additional [measurement units](Widget-Units)
