@@ -7,10 +7,12 @@
   * [PIN Security](Sitemaps#pin-security)
 * [[Widgets]]
   * [Button](Button-Widget)
+  * [Calendar](Calendar-Widget)
   * [Clock](Clock-Widget)
   * [Clock Square](Clock-Square-Widget)
   * [Energy](Energy-Widget)
   * [Gauge](Gauge-Widget)
+  * [Gauge Group](Gauge-Group-Widget)
   * [Light Switch](Light-Switch-Widget)
   * [Light Dimmer](Light-Dimmer-Widget)
   * [Light Color](Light-Color-Widget)
