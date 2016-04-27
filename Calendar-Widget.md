@@ -45,6 +45,9 @@
   </dd>
 </dl>
 
+### Additional notes
+* An event is shown as all-day when both start and end date are at midnight. All-day events that span more than one day, shown as all-day for each of those days.
+
 ## Examples
 ```
 Frame label="{widget:calendar}" {
