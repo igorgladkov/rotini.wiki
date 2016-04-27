@@ -1,5 +1,9 @@
+### 0.4.40
+- New: [Gauge Group](Gauge-Group-Widget) widget
+- Improvement: Support for all-day events in [Calendar](Calendar-Widget) widget [#95](../issues/95)
+
 ### 0.4.39
-- New: [[Calendar Widget]] (early release) [#58](../issues/58)
+- New: [Calendar](Calendar-Widget) widget (early release) [#58](../issues/58)
 - Fix: Invalid widget error when using derived measurement units in Gauge widget
 
 ### 0.4.38
