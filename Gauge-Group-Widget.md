@@ -1,0 +1,53 @@
+## Configuration
+<dl>
+  <dt>Type</dt>
+  <dd>gauge-group</dd>
+  <dt>Items</dt>
+  <dd>
+    <table>
+      <tr>
+        <th>Type</th>
+        <th>Element</th>
+        <th>Item</th>
+        <th>Required</th>
+        <th>Config</th>
+      </tr>
+      <tr valign="top">
+        <td><i>default</i></td>
+        <td>Text</td>
+        <td>Number</td>
+        <td>Yes</td>
+        <td>
+          <a href="Widget-Units">unit</a>: <i>any</i><br />
+          max: <i>number</i>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="5">At least 2 and at most 9 item configs shown above could be specified</td>
+      </tr>
+    </table>
+  </dd>
+  <dt>Default size</dt>
+  <dd>2x1 (adjusted based on the number of items)</dd>
+  <dt>Additional sizes</dt>
+  <dd>
+    1x2<br />
+    1x3<br />
+    2x2<br />
+    2x3<br />
+    3x1<br />
+    3x2<br />
+    3x3
+  </dd>
+</dl>
+
+## Examples
+```
+Frame label="ODROID {widget:gauge-group}" {
+  Text item=System_Memory_Used label="{unit:MB,max:848}" icon="database"
+  Text item=System_CPU label="{unit:%}" icon="memory"
+  Text item=System_Disk_Used label="{unit:GB,max:7}" icon="hdd"
+  Text item=System_CPU_Temperature label="{unit:deg,max:180}" icon="memory"
+}
+```
+[[images/widget-gauge-group-1.png]]
