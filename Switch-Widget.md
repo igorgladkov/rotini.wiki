@@ -49,7 +49,7 @@
 
 ## Examples
 ```
-Frame label="Bedroom Fan {widget:switch}" icon="fan" {
+Frame label="Bedroom Fan {widget:switch,icon:fan}" {
   Switch item=Fan_Bedroom
 }
 ```
@@ -57,7 +57,7 @@ Frame label="Bedroom Fan {widget:switch}" icon="fan" {
 
 #####
 ```
-Frame label="Router Outlet {widget:switch,protected:true}" icon="outlet" {
+Frame label="Router Outlet {widget:switch,protected:true,icon:outlet}" {
   Switch item=Outlet_Router
 }
 ```
@@ -66,7 +66,7 @@ Frame label="Router Outlet {widget:switch,protected:true}" icon="outlet" {
 
 ##### PIN secured
 ```
-Frame label="Router {widget:switch}" icon="outlet" {
+Frame label="Router {widget:switch,icon:outlet}" {
   Switch item=Outlet_Router
   Text label="{item:pin} [A6xnQhbz4Vx2HuGl4lXwZ5U2I8iziLRFnhP5eNfIRvQ]"
 }
