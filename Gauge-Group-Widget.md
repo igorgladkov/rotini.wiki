@@ -44,10 +44,10 @@
 ## Examples
 ```
 Frame label="ODROID {widget:gauge-group}" {
-  Text item=System_Memory_Used label="{unit:MB,max:848}" icon="database"
-  Text item=System_CPU label="{unit:%}" icon="memory"
-  Text item=System_Disk_Used label="{unit:GB,max:7}" icon="hdd"
-  Text item=System_CPU_Temperature label="{unit:deg,max:180}" icon="memory"
+  Text item=System_Memory_Used label="{unit:MB,max:848,icon:database}"
+  Text item=System_CPU label="{unit:%,icon:memory}"
+  Text item=System_Disk_Used label="{unit:GB,max:7,icon:hdd}"
+  Text item=System_CPU_Temperature label="{unit:deg,max:180,icon:memory}"
 }
 ```
 [[images/widget-gauge-group-1.png]]
