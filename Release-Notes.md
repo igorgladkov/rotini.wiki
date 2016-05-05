@@ -1,7 +1,7 @@
 ### 0.5.41
 - New: Support for Android 4.4 (early release)
 - Improvement: Improved widget layout and sizing for both fullscreen and regular modes (this will most likely change number of columns and/or rows that is shown for most devices)
-- Improvement: Performance improvement for widget refresh
+- Improvement: Performance improvements for widget that refresh often
 - Fix: Icons disappearing in gauge-group [#99](../issues/99)
 - Fix: Group Gauges displays wrong icons [#96](../issues/96)
 - Fix: Icons become grayed out in some widgets [#70](../issues/70)
