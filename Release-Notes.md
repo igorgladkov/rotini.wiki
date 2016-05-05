@@ -1,3 +1,17 @@
+### 0.5.41
+- New: Support for Android 4.4 (early release)
+- Improvement: Improved widget layout and sizing for both fullscreen and regular modes (this will most likely change number of columns and/or rows that is shown for most devices)
+- Improvement: Performance improvement for widget refresh
+- Fix: Icons disappearing in gauge-group [#99](../issues/99)
+- Fix: Group Gauges displays wrong icons [#96](../issues/96)
+- Fix: Icons become grayed out in some widgets [#70](../issues/70)
+- Fix: Crash when you exit the app (using back button) in landscape mode on Android 5.0 [#41](../issues/41)
+- Fix: Widgets do not fill vertical space on Android 5.0 in fullscreen mode [#42](../issues/42)
+- Fix: Broken layout after a value update in [Gauge Group](Gauge-Group-Widget) widget
+- Fix: Incorrect order of gauges in [Gauge Group](Gauge-Group-Widget) widget
+- Fix: Prevent usage of voice commands on systems that don't support it 
+- Other bug fixes
+
 ### 0.4.40
 - New: [Gauge Group](Gauge-Group-Widget) widget
 - Improvement: Support for all-day events in [Calendar](Calendar-Widget) widget [#95](../issues/95)
