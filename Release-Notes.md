@@ -1,3 +1,6 @@
+### 0.5.42
+- New: [Linear Gauge Group](Linear-Gauge-Group-Widget) widget
+
 ### 0.5.41
 - New: Support for Android 4.4 (early release)
 - Improvement: Improved widget layout and sizing for both fullscreen and regular modes (this will most likely change number of columns and/or rows that is shown for most devices)
