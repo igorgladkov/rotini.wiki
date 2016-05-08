@@ -10,6 +10,7 @@
 * [Light Color](Light-Color-Widget)
 * [Light Color Advanced](Light-Color-Advanced-Widget)
 * [Light Temperature](Light-Temperature-Widget)
+* [Linear Gauge Group](Linear-Gauge-Group-Widget)
 * [Image](Image-Widget)
 * [Music](Music-Widget)
 * [Outlet](Outlet-Widget)
