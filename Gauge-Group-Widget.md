@@ -51,3 +51,12 @@ Frame label="ODROID {widget:gauge-group}" {
 }
 ```
 [[images/widget-gauge-group-1.png]]
+
+```
+Frame label="Home Theater {widget:gauge-group}" {
+  Text item=Meter_Outlet_W label="Power {unit:W,max:200,icon:energy}"
+  Text item=Meter_Outlet_A label="Load {unit:A,max:15,icon:energy}"
+  Text item=Meter_Outlet_V label="Voltage {unit:V,max:200,icon:energy}"
+}
+```
+[[images/widget-gauge-group-2.png]]
