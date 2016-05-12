@@ -1,3 +1,6 @@
+### 0.5.44
+- Improvement: Performance improvements
+
 ### 0.5.42
 - New: [Linear Gauge Group](Linear-Gauge-Group-Widget) widget
 
