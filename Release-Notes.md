@@ -1,7 +1,7 @@
 ### 0.6.46
 ###### New
 - [Scene](Scene-Widget) widget
-- Support for alternative remote server access (re-configure server in Settings) [#44](../issues/44)
+- Support for alternative remote server access [#44](../issues/44)
 - 7 new [icons](Widget-Icons) (also, memory icon has been updated)
 
 ###### Improvements
