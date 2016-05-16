@@ -2,7 +2,7 @@
 ###### New
 - [Scene](Scene-Widget) widget
 - Support for alternative remote server access [#44](../issues/44)
-- 7 new [icons](Widget-Icons)
+- 7 new [icons](Widget-Icons) (also, memory icon has been updated)
 
 ###### Improvements
 - Support for PIN in [Mode](Mode-Widget) widget [#81](../issues/81)
