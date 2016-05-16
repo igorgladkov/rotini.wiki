@@ -27,6 +27,9 @@
         <td>String</td>
         <td>No</td>
       </tr>
+      <tr>
+        <td colspan="4">additional info about [[Widget PIN Security]]</td>
+      </tr>
     </table>
   </dd>
   <dt>Default size</dt>
