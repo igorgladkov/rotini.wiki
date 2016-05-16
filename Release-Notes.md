@@ -9,7 +9,7 @@
 - Support for 2x2 size in [Mode](Mode-Widget) widget
 - Ability to set an icon to any mode in [Mode](Mode-Widget) widget
 - All PIN secured widgets will have 10 second interval to change a state without asking for a pin again
-- Support for satellite, hybrid, and terrain maps in [Map Advanced](Map-Advanced-Widget) widget [#31](../issues/31)
+- Support for satellite, hybrid, and terrain maps in Map Advanced widget [#31](../issues/31)
 - Network connectivity notification and auto-reload on reconnect
 
 ###### Fixes
