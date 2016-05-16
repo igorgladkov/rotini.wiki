@@ -1,3 +1,21 @@
+### 0.6.46
+###### New
+- [Scene](Scene-Widget) widget
+- Support for alternative remote server access [#44](../issues/44)
+- 7 new [icons](Widget-Icons)
+
+###### Improvements
+- Support for PIN in [Mode](Mode-Widget) widget [#81](../issues/81)
+- Support for 2x2 size in [Mode](Mode-Widget) widget
+- Ability to set an icon to any mode in [Mode](Mode-Widget) widget
+- All PIN secured widgets will have 10 second interval to change a state without asking for a pin again
+- Support for satellite, hybrid, and terrain maps in [Map Advanced](Map-Advanced-Widget) widget [#31](../issues/31)
+- Network connectivity notification and auto-reload on reconnect
+
+###### Fixes
+- Gauge group sizing broken when there is only one row [#101](../issues/101)
+- Other bug and crash fixes
+
 ### 0.5.44
 - Improvement: Performance improvements
 
