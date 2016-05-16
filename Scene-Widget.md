@@ -27,6 +27,15 @@
         <td>Switch</td>
         <td>2-5 switch items required, unless selection item is used</td>
       </tr>
+      <tr>
+        <td>pin</td>
+        <td>Text</td>
+        <td>String</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td colspan="4">additional info about [[Widget PIN Security]]</td>
+      </tr>
     </table>
   </dd>
   <dt>Default size</dt>
@@ -81,6 +90,18 @@ Frame label="Alarm {widget:scene,protected:true}" {
     armed="Armed {icon:lock}",
     disarmed="Disarmed {icon:unlock}"
   ]
+}
+```
+[[images/widget-scene-3.png]]
+
+##### PIN security
+```
+Frame label="Alarm {widget:scene}" {
+  Selection item=Alarm_House mappings=[
+    armed="Armed {icon:lock}",
+    disarmed="Disarmed {icon:unlock}"
+  ]
+  Text label="{item:pin} [A6xnQhbz4Vx2HuGl4lXwZ5U2I8iziLRFnhP5eNfIRvQ]"
 }
 ```
 [[images/widget-scene-3.png]]
