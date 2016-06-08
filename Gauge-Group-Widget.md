@@ -23,21 +23,22 @@
         </td>
       </tr>
       <tr>
-        <td colspan="5">At least 2 and at most 9 item configs shown above could be specified</td>
+        <td colspan="5">Between 2 and 9 item configs shown above could be specified</td>
       </tr>
     </table>
   </dd>
   <dt>Default size</dt>
-  <dd>2x1 (adjusted based on the number of items)</dd>
+  <dd>Adjusted based on the number of items</dd>
   <dt>Additional sizes</dt>
   <dd>
-    1x2<br />
-    1x3<br />
-    2x2<br />
-    2x3<br />
-    3x1<br />
-    3x2<br />
-    3x3
+    1x2 (2 items max)<br />
+    1x3 (3 items max)<br />
+    2x1 (2 items max)<br />
+    2x2 (4 items max)<br />
+    2x3 (6 items max)<br />
+    3x1 (3 items max)<br />
+    3x2 (6 items max)<br />
+    3x3 (9 items max)
   </dd>
 </dl>
 
