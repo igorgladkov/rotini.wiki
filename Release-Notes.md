@@ -1,3 +1,14 @@
+### 0.7.58
+###### Improvements
+- Performance improvements throughout the app (major internal changes)
+- Support for RPM unit [#114](../issues/114)
+
+###### Fixes
+- Crash when using PIN on Android 4.4 [#109](../issues/109)
+- Crash during setup when using self-signed certificate on Android 4.4 [#121](../issues/121)
+- Backdrop image should refresh when associated item has been updated
+- Other bug and crash fixes
+
 ### 0.6.46
 ###### New
 - [Scene](Scene-Widget) widget
