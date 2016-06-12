@@ -283,6 +283,10 @@
     <td>lux</td>
   </tr>
   <tr>
+    <td>rpm</td>
+    <td>rpm</td>
+  </tr>
+  <tr>
     <td>cal</td>
     <td>calorie</td>
   </tr>
