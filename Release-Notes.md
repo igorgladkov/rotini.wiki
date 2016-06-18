@@ -1,3 +1,16 @@
+### 0.8.62
+###### New
+- Clock screensaver (timeout or item state based)
+
+###### Improvements
+- Support for spinner configuration for Mode widget [#47](../issues/47)
+
+###### Fixes
+- Mode widget doesn't always trigger when selecting a mode bug [#112](../issues/112)
+- Image widget shows incorrect or switched images [#131](../issues/131)
+- Sitemap selection is switched by itself to first sitemap in the list [#132](../issues/132)
+- Other crash fixes
+
 ### 0.7.58
 ###### Improvements
 - Performance improvements throughout the app (major internal changes)
