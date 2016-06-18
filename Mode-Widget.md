@@ -52,6 +52,18 @@ Frame label="{widget:mode}" {
 ```
 [[images/widget-mode-1.png]]
 
+##### Spinner
+```
+Frame label="{widget:mode,spinner:true}" {
+  Selection item=Mode_House mappings=[
+    armed="Armed {icon:lock}",
+    home="At home {icon:home}",
+    disarmed="Disarmed {icon:unlock}"
+  ]
+}
+```
+[[images/widget-mode-5.png]]
+
 ##### Specific icons
 ```
 Frame label="{widget:mode}" {
