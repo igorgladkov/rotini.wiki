@@ -36,3 +36,6 @@
 * [[Widget Icons]]
 * [[Widget Units]]
 * [[Widget PIN Security]]
+
+## Features
+* [[Screensaver]]
