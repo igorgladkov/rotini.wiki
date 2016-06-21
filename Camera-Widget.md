@@ -10,7 +10,7 @@
         <th>Item</th>
         <th>Required</th>
       </tr>
-      <tr>
+      <tr valign="top">
         <td>
           Image<br />
           Video
