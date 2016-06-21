@@ -1,3 +1,13 @@
+### 0.9.63
+###### New
+- [Camera widget](Camera-Widget)
+
+###### Improvements
+- Contact item support for [screensaver](Screensaver)
+
+###### Fixes
+- Screensaver timeout timer not reset at item update [#133](../issues/133)
+
 ### 0.8.62
 ###### New
 - Clock screensaver (timeout or item state based)
