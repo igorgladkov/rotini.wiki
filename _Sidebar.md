@@ -8,6 +8,7 @@
 * [[Widgets]]
   * [Button](Button-Widget)
   * [Calendar](Calendar-Widget)
+  * [Camera](Camera-Widget)
   * [Clock](Clock-Widget)
   * [Clock Square](Clock-Square-Widget)
   * [Energy](Energy-Widget)
