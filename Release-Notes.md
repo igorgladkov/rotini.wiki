@@ -3,7 +3,7 @@
 - [Camera widget](Camera-Widget)
 
 ###### Improvements
-- Contact item support for [screensaver](Screensaver)
+- Various [screensaver](Screensaver) changes
 
 ###### Fixes
 - Screensaver timeout timer not reset at item update [#133](../issues/133)
