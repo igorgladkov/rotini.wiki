@@ -11,7 +11,7 @@ Sitemap labels will be shown as items in the list.
 
 [[images/screenshot-1.png]]
 
-Each sitemap can also have a custom icon:
+Each sitemap can also have a custom icon that will be shown in the list:
 ````
 sitemap home label="Home {icon:home}"
 {
