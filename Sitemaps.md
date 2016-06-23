@@ -7,8 +7,17 @@ The sitemap configuration goes as follows:
 ### Examples
 
 #### List of sitemaps
-Sitemap labels will be shown as items in the list  
+Sitemap labels will be shown as items in the list.
+
 [[images/screenshot-1.png]]
+
+Each sitemap can also have a custom icon:
+````
+sitemap home label="Home {icon:home}"
+{
+  [CONFIG]
+}
+````
 
 #### Sitemap (no pages)
 ```
