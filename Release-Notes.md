@@ -1,3 +1,9 @@
+### 0.10.64
+###### Improvements
+- Support for multiple sitemap densities (adjustable in settings)
+- Ability to set custom icon for a [sitemap](../Sitemaps)
+- List of [sitemaps](../Sitemaps) is now sorted alphabetically
+
 ### 0.9.63
 ###### New
 - [Camera widget](Camera-Widget)
