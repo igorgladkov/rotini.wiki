@@ -1,3 +1,8 @@
+### 0.11.67
+###### Improvements
+- Swipe-to-refresh support for sitemap tabs
+- 1 minute auto-refresh for selected sitemap and 10 minutes auto-refresh for list of sitemaps while the app is active
+
 ### 0.10.64
 ###### Improvements
 - Support for multiple sitemap densities (adjustable in settings)
