@@ -3,6 +3,9 @@
 - Swipe-to-refresh support for sitemap tabs
 - Periodic auto-refresh for selected sitemap (every minute) and list of sitemaps (every 10 minutes) while the app is active
 
+###### Fixes
+- Some connections are not closed after application goes into background
+
 ### 0.10.64
 ###### Improvements
 - Support for multiple sitemap densities (adjustable in settings)
