@@ -1,3 +1,10 @@
+### 0.11.69
+###### Improvements
+- Showing more details for widget configuration errors
+
+###### Fixes
+- Several bug and crash fixes
+
 ### 0.11.67
 ###### Improvements
 - Swipe-to-refresh support for sitemap tabs
