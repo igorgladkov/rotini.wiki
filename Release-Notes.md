@@ -1,3 +1,7 @@
+### 0.11.71
+###### Fixes
+- Widgets lose transparency when page has a backdrop after swipe-to-refresh [#140](../issues/140)
+
 ### 0.11.69
 ###### Improvements
 - Showing more details for widget configuration errors
