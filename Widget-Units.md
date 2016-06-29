@@ -274,7 +274,7 @@
     <td>atmosphere</td>
   </tr>
   <tr>
-    <td rowspan="5">Miscellaneous</td>
+    <td rowspan="6">Miscellaneous</td>
     <td>lm</td>
     <td>lumen</td>
   </tr>
