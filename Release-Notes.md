@@ -1,3 +1,7 @@
+### 0.12.72
+###### New
+- [Room widget](Room-Widget)
+
 ### 0.11.71
 ###### Fixes
 - Widgets lose transparency when page has a backdrop after swipe-to-refresh [#140](../issues/140)
