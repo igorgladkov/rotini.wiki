@@ -16,6 +16,7 @@
 * [Mode](Mode-Widget)
 * [Music](Music-Widget)
 * [Outlet](Outlet-Widget)
+* [Room](Room-Widget)
 * [Scene](Scene-Widget)
 * [Switch](Switch-Widget)
 * [Temperature](Temperature-Widget)
