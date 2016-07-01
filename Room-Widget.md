@@ -89,8 +89,8 @@ Frame label="Living Room {widget:room}" {
   Switch item=Lights_Living_Room label="{item:lights}"
   Text item=Sensor_Motion_Living_Room label="{item:motion}"
   Text item=Sensor_Door_Living_Room label="{item:door}"
-  Text item=Sensor_Temperature_Living_Room label="{temperature}"
-  Text item=Sensor_Humidity_Living_Room label="{humidity}"
+  Text item=Sensor_Temperature_Living_Room label="{item:temperature}"
+  Text item=Sensor_Humidity_Living_Room label="{item:humidity}"
 }
 ```
 [[images/widget-room-1.png]]
@@ -101,8 +101,8 @@ Frame label="Bathroom {widget:room,size:3x1}" {
   Switch item=Lights_Bathroom label="{item:lights}"
   Switch item=Fan_Bathroom label="{item:fan}"
   Text item=Sensor_Door_Bathroom label="{item:door}"
-  Text item=Sensor_Temperature_Bathroom label="{temperature}"
-  Text item=Sensor_Humidity_Bathroom label="{humidity}"
+  Text item=Sensor_Temperature_Bathroom label="{item:temperature}"
+  Text item=Sensor_Humidity_Bathroom label="{item:humidity}"
 }
 ```
 [[images/widget-room-6.png]]
@@ -114,8 +114,8 @@ Frame label="Living Room {widget:room,size:2x2}" {
   Switch item=Fan_Living_Room label="{item:fan}"
   Text item=Sensor_Motion_Living_Room label="{item:motion}"
   Text item=Sensor_Door_Living_Room label="{item:door}"
-  Text item=Sensor_Temperature_Living_Room label="{temperature}"
-  Text item=Sensor_Humidity_Living_Room label="{humidity}"
+  Text item=Sensor_Temperature_Living_Room label="{item:temperature}"
+  Text item=Sensor_Humidity_Living_Room label="{item:humidity}"
 }
 ```
 [[images/widget-room-2.png]]
@@ -125,7 +125,7 @@ Frame label="Living Room {widget:room,size:2x2}" {
 Frame label="Secret Room {widget:room}" {
   Switch item=Lights_Secret_Room label="{item:lights}"
   Text item=Sensor_Door_Secret_Room label="{item:door}"
-  Text item=Sensor_Temperature_Secret_Room label="{temperature}"
+  Text item=Sensor_Temperature_Secret_Room label="{item:temperature}"
   Text label="{item:pin} [A6xnQhbz4Vx2HuGl4lXwZ5U2I8iziLRFnhP5eNfIRvQ=]"
 }
 ```
