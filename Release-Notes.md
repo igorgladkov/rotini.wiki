@@ -6,7 +6,7 @@
 - Unable to connect when on non-local wifi [#125](../issues/125)
 
 ###### Location Details  
-Location coordinates or address can be report to specified items (both should be String, Location is not supported yet).  
+Location coordinates or address can report to specified items (both should be String, Location is not supported yet).  
 Location is reported every 10 seconds when the app is open and every minute when it's inactive.  
 More options, including geofencing, will be added later.
 
