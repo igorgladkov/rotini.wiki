@@ -1,3 +1,10 @@
+### 0.13.76
+###### Improvements
+- Support for [millisecond units](../Widget-Units)
+
+###### Fixes
+- Several bug and crash fixes
+
 ### 0.13.75
 ###### New
 - Ability to report device location back to a server (experimental feature).  
