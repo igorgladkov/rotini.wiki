@@ -5,7 +5,11 @@
     <th>Unit</th>
   </tr>
   <tr>
-    <td rowspan="4">Time</td>
+    <td rowspan="5">Time</td>
+    <td>ms</td>
+    <td>millisecond</td>
+  </tr>
+  <tr>
     <td>s</td>
     <td>second</td>
   </tr>
