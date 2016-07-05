@@ -1,3 +1,6 @@
+### 0.13.77
+- Bug fixes
+
 ### 0.13.76
 ###### Improvements
 - Support for [millisecond units](Widget-Units)
