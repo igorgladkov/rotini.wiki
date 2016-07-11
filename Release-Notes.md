@@ -1,3 +1,13 @@
+### 0.14.80
+###### Improvements
+- Screensaver can now be adjusted to minimize screen burn-in
+- Improved [Button widget](Button-Widget) with icon and custom command support [#84](../issues/84)
+- Simplified icon configuration for widgets and items (e.g. {icon:fan})
+
+###### Fixes
+- Clock screensaver date format is not localized ([bug report](https://plus.google.com/118235989122109090731/posts/XGhZGx52TZ9))
+- Day labels are not updated in [Weather Forecast widget](Weather-Forecast-Widget) through midnight [#122](../issues/122)
+
 ### 0.13.77-79
 - Bug fixes
 
