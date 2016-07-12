@@ -1,4 +1,8 @@
-### 0.14.81
+### 0.15.83
+##### New
+- Help section that contains information about the app and various diagnostics (more will be added later)
+
+### 0.14.81-82
 - Bug fixes
 
 ### 0.14.80
