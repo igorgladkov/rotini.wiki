@@ -1,10 +1,13 @@
+### 0.14.81
+- Bug fixes
+
 ### 0.14.80
-###### Improvements
+##### Improvements
 - Screensaver can now be adjusted to minimize screen burn-in
 - Improved [Button widget](Button-Widget) with icon and custom command support [#84](../issues/84)
 - Simplified icon configuration for widgets and items (e.g. {icon:fan})
 
-###### Fixes
+##### Fixes
 - Clock screensaver date format is not localized ([bug report](https://plus.google.com/118235989122109090731/posts/XGhZGx52TZ9))
 - Day labels are not updated in [Weather Forecast widget](Weather-Forecast-Widget) through midnight [#122](../issues/122)
 
@@ -12,94 +15,94 @@
 - Bug fixes
 
 ### 0.13.76
-###### Improvements
+##### Improvements
 - Support for [millisecond units](Widget-Units)
 
-###### Fixes
+##### Fixes
 - Several bug and crash fixes
 
 ### 0.13.75
-###### New
+##### New
 - Ability to report device location back to a server (experimental feature).  
 
-###### Fixes
+##### Fixes
 - Unable to connect when on non-local wifi [#125](../issues/125)
 
-###### Location Details  
+##### Location Details  
 Location coordinates or address can report to specified items (both should be String, Location is not supported yet).  
 Location is reported every 10 seconds when the app is open and every minute when it's inactive.  
 More options, including geofencing, will be added later.
 
 ### 0.12.72
-###### New
+##### New
 - [Room widget](Room-Widget)
 
 ### 0.11.71
-###### Fixes
+##### Fixes
 - Widgets lose transparency when page has a backdrop after swipe-to-refresh [#140](../issues/140)
 
 ### 0.11.69
-###### Improvements
+##### Improvements
 - Showing more details for widget configuration errors
 
-###### Fixes
+##### Fixes
 - Several bug and crash fixes
 
 ### 0.11.67
-###### Improvements
+##### Improvements
 - Swipe-to-refresh support for sitemap tabs
 - Periodic auto-refresh for selected sitemap (every minute) and list of sitemaps (every 10 minutes) while the app is active
 
-###### Fixes
+##### Fixes
 - Some connections are not closed after application goes into background
 
 ### 0.10.64
-###### Improvements
+##### Improvements
 - Support for multiple sitemap densities (adjustable in settings)
 - Ability to set custom icon for a [sitemap](../Sitemaps)
 - List of [sitemaps](../Sitemaps) is now sorted alphabetically
 
 ### 0.9.63
-###### New
+##### New
 - [Camera widget](Camera-Widget)
 
-###### Improvements
+##### Improvements
 - Various [screensaver](Screensaver) changes
 
-###### Fixes
+##### Fixes
 - Screensaver timeout timer not reset at item update [#133](../issues/133)
 
 ### 0.8.62
-###### New
+##### New
 - Clock screensaver (timeout or item state based)
 
-###### Improvements
+##### Improvements
 - Support for spinner configuration for Mode widget [#47](../issues/47)
 
-###### Fixes
+##### Fixes
 - Mode widget doesn't always trigger when selecting a mode bug [#112](../issues/112)
 - Image widget shows incorrect or switched images [#131](../issues/131)
 - Sitemap selection is switched by itself to first sitemap in the list [#132](../issues/132)
 - Other crash fixes
 
 ### 0.7.58
-###### Improvements
+##### Improvements
 - Performance improvements throughout the app (major internal changes)
 - Support for RPM unit [#114](../issues/114)
 
-###### Fixes
+##### Fixes
 - Crash when using PIN on Android 4.4 [#109](../issues/109)
 - Crash during setup when using self-signed certificate on Android 4.4 [#121](../issues/121)
 - Backdrop image should refresh when associated item has been updated
 - Other bug and crash fixes
 
 ### 0.6.46
-###### New
+##### New
 - [Scene](Scene-Widget) widget
 - Support for alternative remote server access [#44](../issues/44)
 - 7 new [icons](Widget-Icons) (also, memory icon has been updated)
 
-###### Improvements
+##### Improvements
 - Support for PIN in [Mode](Mode-Widget) widget [#81](../issues/81)
 - Support for 2x2 size in [Mode](Mode-Widget) widget
 - Ability to set an icon to any mode in [Mode](Mode-Widget) widget
@@ -107,7 +110,7 @@ More options, including geofencing, will be added later.
 - Support for satellite, hybrid, and terrain maps in Map Advanced widget [#31](../issues/31)
 - Network connectivity notification and auto-reload on reconnect
 
-###### Fixes
+##### Fixes
 - Gauge group sizing broken when there is only one row [#101](../issues/101)
 - Other bug and crash fixes
 
