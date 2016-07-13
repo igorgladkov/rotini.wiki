@@ -1,3 +1,11 @@
+### 0.16.84
+##### New
+- 66 new icons
+- List of icons in Help section
+
+##### Fixes
+- Tasker plugin is stuck in loading state [#152](../issues/152)
+
 ### 0.15.83
 ##### New
 - Help section that contains information about the app and various diagnostics (more will be added later)
