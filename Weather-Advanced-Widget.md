@@ -97,7 +97,10 @@
   <dt>Default size</dt>
   <dd>2x1</dd>
   <dt>Additional sizes</dt>
-  <dd>2x2</dd>
+  <dd>
+    2x2<br />
+    3x1
+  </dd>
 </dl>
 
 ### Additional notes
@@ -164,3 +167,18 @@ Frame label="New York {widget:weather-advanced,size:2x2}" {
 }
 ```
 [[images/widget-weather-advanced-3.png]]
+
+##### 3x1 size
+```
+Frame label="New York {widget:weather-advanced,size:3x1}" {
+  Text item=Weather_Condition label="{item:condition}"
+  Text item=Weather_Condition_Caption label="{item:condition-caption}"
+  Text item=Weather_Temperature label="{item:temperature}"
+  Text item=Weather_Precipitation label="{item:precipitation}"
+  Text item=Weather_Humidity label="{item:humidity}"
+  Text item=Weather_Wind_Speed label="{item:wind-speed}"
+  Text item=Weather_Wind_Direction label="{item:wind-direction}"
+  Text item=Weather_Pressure label="{item:pressure}"
+}
+```
+[[images/widget-weather-advanced-5.png]]
