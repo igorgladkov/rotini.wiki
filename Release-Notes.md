@@ -1,3 +1,15 @@
+### 0.17.86
+##### New
+- Connection status information in Help section
+- Megawatt-hour and gigawatt-hour [units](Widget-Units)    
+
+##### Improvements
+- Support for 3x1 size in [Weather Advanced widget](Weather-Advances-Widget) [#126](../issues/126)
+
+##### Fixes
+- [Scene widget](Scene-Widget) icons displayed in wrong order [#151](../issues/151)
+- [Weather Forecast widget](Weather-Forecast-Widget) does not size automatically based on number of configured items
+
 ### 0.16.84
 ##### New
 - 66 new icons
