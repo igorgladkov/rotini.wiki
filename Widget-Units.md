@@ -113,7 +113,7 @@
     <td>gallon</td>
   </tr>
   <tr>
-    <td rowspan="9">Energy / power</td>
+    <td rowspan="11">Energy / power</td>
     <td>V</td>
     <td>volt</td>
   </tr>
@@ -140,6 +140,14 @@
   <tr>
     <td>kWh</td>
     <td>kilowatt-hour</td>
+  </tr>
+  <tr>
+    <td>MWh</td>
+    <td>megawatt-hour</td>
+  </tr>
+  <tr>
+    <td>GWh</td>
+    <td>gigawatt-hour</td>
   </tr>
   <tr>
     <td>PF</td>
