@@ -4,7 +4,7 @@
 - Megawatt-hour and gigawatt-hour [units](Widget-Units)    
 
 ##### Improvements
-- Support for 3x1 size in [Weather Advanced widget](Weather-Advances-Widget) [#126](../issues/126)
+- Support for 3x1 size in [Weather Advanced widget](Weather-Advanced-Widget) [#126](../issues/126)
 
 ##### Fixes
 - [Scene widget](Scene-Widget) icons displayed in wrong order [#151](../issues/151)
