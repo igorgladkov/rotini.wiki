@@ -1,3 +1,6 @@
+### 0.17.88
+- Bug fixes
+
 ### 0.17.86
 ##### New
 - Connection status information in Help section
