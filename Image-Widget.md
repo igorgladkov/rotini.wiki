@@ -12,7 +12,7 @@
       </tr>
       <tr>
         <td>Image</td>
-        <td>None</td>
+        <td><i>None</i></td>
         <td>Yes</td>
       </tr>
     </table>
