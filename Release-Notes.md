@@ -2,6 +2,9 @@
 ##### New
 - [Room View widget](Room-View-Widget)
 
+##### Improvements
+- Custom order, custom icons and generic switch/sensor items for [Room widget](Room-Widget)
+
 ### 0.17.90
 - Bug fixes
 
