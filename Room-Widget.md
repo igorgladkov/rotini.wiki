@@ -84,7 +84,7 @@
         <td>No</td>
       </tr>
       <tr>
-        <td colspan="4">Between 3 and 6 item configs could be specified depending on the size.<br />Order of items is preserved in UI</td>
+        <td colspan="4">Between 3 and 6 item configs could be specified depending on the size.<br />Items can be used more than once. <br />Order of items is preserved in UI</td>
       </tr>
     </table>
   </dd>
