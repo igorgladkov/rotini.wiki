@@ -1,3 +1,6 @@
+### 0.18.93
+- Bug fixes
+
 ### 0.18.91
 ##### New
 - [Room View widget](Room-View-Widget)
