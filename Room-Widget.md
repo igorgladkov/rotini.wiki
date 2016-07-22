@@ -11,53 +11,80 @@
         <th>Item</th>
         <th>Required</th>
       </tr>
-      <tr valign="top">
+      <tr>
+        <td>switch</td>
+        <td>Switch</td>
+        <td>Switch</td>
+        <td>No</td>
+      </tr>
+      <tr>
         <td>lights</td>
         <td>Switch</td>
         <td>Switch</td>
         <td>No</td>
       </tr>
-      <tr valign="top">
+      <tr>
         <td>fan</td>
         <td>Switch</td>
         <td>Switch</td>
         <td>No</td>
       </tr>
-      <tr valign="top">
-        <td>motion</td>
+      <tr>
+        <td>lock</td>
+        <td>Switch</td>
+        <td>Switch</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td>sensor</td>
         <td>Text</td>
         <td>Contact</td>
         <td>No</td>
       </tr>
-      <tr valign="top">
+      <tr>
         <td>door</td>
         <td>Text</td>
         <td>Contact</td>
         <td>No</td>
       </tr>
-      <tr valign="top">
+      <tr>
+        <td>window</td>
+        <td>Text</td>
+        <td>Contact</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td>motion</td>
+        <td>Text</td>
+        <td>Contact</td>
+        <td>No</td>
+      </tr>
+      <tr>
         <td>temperature</td>
         <td>Text</td>
         <td>Number</td>
         <td>No</td>
       </tr>
-      <tr valign="top">
+      <tr>
         <td>humidity</td>
         <td>Text</td>
         <td>Number</td>
         <td>No</td>
       </tr>
-      <tr valign="top">
+      <tr>
         <td>air-quality</td>
         <td>Text</td>
         <td>Number</td>
         <td>No</td>
       </tr>
       <tr>
-        <td colspan="4">Between 3 and 6 item configs could be specified depending on the size</td>
+        <td>pin (<a href="Widget-PIN-Security">info</a>)</td>
+        <td>Text</td>
+        <td>String</td>
+        <td>No</td>
       </tr>
       <tr>
-        <td colspan="4">additional info about [[Widget PIN Security]]</td>
+        <td colspan="4">Between 3 and 6 item configs could be specified depending on the size.<br />Order of items is preserved in UI</td>
       </tr>
     </table>
   </dd>
@@ -119,6 +146,16 @@ Frame label="Living Room {widget:room,size:2x2}" {
 }
 ```
 [[images/widget-room-2.png]]
+
+###### Custom icons
+```
+Frame label="Kitchen {widget:room}" {
+  Switch item=Lights_Kitchen label="{item:lights}"
+  Switch item=Device_Coffee label="{item:switch,icon:coffee}"
+  Switch item=Sensor_Motion_Kitchen label="{item:motion}"
+}
+```
+[[images/widget-room-7.png]]
 
 ###### PIN secured
 ```
