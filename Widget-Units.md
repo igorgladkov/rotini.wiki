@@ -286,7 +286,16 @@
     <td>atmosphere</td>
   </tr>
   <tr>
-    <td rowspan="6">Miscellaneous</td>
+    <td rowspan="2">Fitness</td>
+    <td>cal</td>
+    <td>calorie</td>
+  </tr>
+  <tr>
+    <td>steps</td>
+    <td>steps</td>
+  </tr>
+  <tr>
+    <td rowspan="5">Miscellaneous</td>
     <td>lm</td>
     <td>lumen</td>
   </tr>
@@ -297,10 +306,6 @@
   <tr>
     <td>rpm</td>
     <td>rpm</td>
-  </tr>
-  <tr>
-    <td>cal</td>
-    <td>calorie</td>
   </tr>
   <tr>
     <td>deg</td>
