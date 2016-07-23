@@ -1,3 +1,8 @@
+### 0.19.94
+##### New
+- 45 new icons
+- Steps [measurement unit](Widget-Units)
+
 ### 0.18.93
 - Bug fixes
 
