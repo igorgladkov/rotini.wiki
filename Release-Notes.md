@@ -1,3 +1,12 @@
+### 0.20.96
+##### Improvements
+- Support for `tilted` state in Window Sensor widget [#159](../issues/159)
+- Show only new icons in Help - Icons
+
+##### Fixes
+- Items are not loaded from OH2 in Tasker plugin [#152](../issues/152)
+- Other bug and crash fixes
+
 ### 0.19.95
 - Bug fixes
 
