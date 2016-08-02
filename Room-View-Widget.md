@@ -90,7 +90,7 @@
         <td>No</td>
       </tr>
       <tr>
-        <td colspan="4">Between 2 and 6 item configs could be specified depending on the size.<br />Items can be used more than once. <br />Order of items is preserved in UI</td>
+        <td colspan="4">Between 2 and 6 item configs could be specified depending on the size.<br />Items can be used more than once. <br />Order of items is preserved in UI.</td>
       </tr>
     </table>
   </dd>
@@ -134,7 +134,7 @@ Frame label="Bedroom {widget:room-view,size:2x2}" {
 
 ###### 2x1 size, custom icons
 ```
-Frame label="Kitchen {widget:room,size:2x1}" {
+Frame label="Kitchen {widget:room-view,size:2x1}" {
   Image url="http://localhost/images/kitchen.jpeg" label="{item:photo}"
   Switch item=Lights_Kitchen label="{item:lights}"
   Switch item=Sensor_Motion_Kitchen label="{item:motion}"
@@ -145,7 +145,7 @@ Frame label="Kitchen {widget:room,size:2x1}" {
 
 ###### 3x1 size
 ```
-Frame label="Backyard {widget:room,size:3x1}" {
+Frame label="Backyard {widget:room-view,size:3x1}" {
   Image url="http://localhost/images/backyard.jpeg" label="{item:photo}"
   Switch item=Lights_Backyard label="{item:lights}"
   Switch item=Sensor_Motion_Backyard label="{item:motion}"
@@ -153,3 +153,52 @@ Frame label="Backyard {widget:room,size:3x1}" {
 }
 ```
 [[images/widget-room-view-4.png]]
+
+###### Embedded page
+```
+Frame label="Living Room {widget:room}" {
+  Image url="http://localhost/images/living-room.jpeg" label="{item:photo}"
+  Switch item=Lights_Living_Room label="{item:lights}"
+  Switch item=Fan_Living_Room label="{item:fan}"
+  Switch item=Switch_TV label="{item:switch,icon:tv}"
+  Switch item=Sensor_Motion_Living_Room label="{item:motion}"
+  Switch item=Sensor_Temperature_Living_Room label="{item:temperature}"
+
+  Text {
+    Frame label="Lights {widget:light-switch}" {
+      Switch item=Lights_Living_Room
+    }
+
+    Frame label="Home Theater {widget:scene}" {
+      Selection item=Harmony_Activity mappings=[
+        "TV"="TV {icon:tv}",
+        "Blu-ray Player"="Blu-ray {icon:playstation}",
+        "PowerOff"="OFF {icon:switch}",
+        "Nexus"="Nexus {icon:gamepad}",
+        "Chromecast"="Chromecast {icon:cast}"
+      ]
+    }
+    
+    Frame label="Usage {widget:energy}" {
+      Text item=Meter_Living_Room {unit:W,max:1500}"
+    }
+    
+    Frame label="Lights Color {widget:light-color}" {
+      Colorpicker item=Light_Color_Living_Room
+    }
+    
+    Frame label="Fan {widget:switch,icon:fan}" {
+      Switch item=Fan_Living_Room
+    }
+
+    Frame label="Motion {widget:motion-sensor}" {
+      Text item=Sensor_Motion_Living_Room
+    }
+    
+    Frame label="Temperature {widget:temperature}" {
+      Text item=Sensor_Temperature_Living_Room
+    }
+  }
+}
+```
+[[images/widget-room-view-full-1.png]]
