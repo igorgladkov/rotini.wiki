@@ -94,6 +94,8 @@
       </tr>
     </table>
   </dd>
+  <dt>Embedded page</dt>
+  <dd>Can contain all supported widgets. Will be auto-dismissed after 60 seconds.</dd>
   <dt>Default size</dt>
   <dd>Adjusted based on the number of items</dd>
   <dt>Additional sizes</dt>
