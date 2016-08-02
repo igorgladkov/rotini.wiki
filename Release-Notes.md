@@ -1,6 +1,6 @@
 ### 0.21.97
 ##### New
-- Embedded pages in [Room View](Room-View-Widget) widget
+- Embedded pages in [Room View](Room-View-Widget#embedded-page) widget
 
 ### 0.20.96
 ##### Improvements
