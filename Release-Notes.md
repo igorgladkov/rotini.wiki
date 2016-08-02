@@ -1,3 +1,7 @@
+### 0.21.97
+##### New
+- Embedded pages in [Room View](Room-View-Widget) widget
+
 ### 0.20.96
 ##### Improvements
 - Support for `tilted` state in Window Sensor widget [#159](../issues/159)
@@ -20,7 +24,7 @@
 
 ### 0.18.91
 ##### New
-- [Room View widget](Room-View-Widget)
+- [Room View](Room-View-Widget) widget
 
 ##### Improvements
 - Custom order, custom icons and generic switch/sensor items for [Room widget](Room-Widget)
