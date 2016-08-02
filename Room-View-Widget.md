@@ -158,7 +158,7 @@ Frame label="Backyard {widget:room-view,size:3x1}" {
 
 ###### Embedded page
 ```
-Frame label="Living Room {widget:room}" {
+Frame label="Living Room {widget:room-view}" {
   Image url="http://localhost/images/living-room.jpeg" label="{item:photo}"
   Switch item=Lights_Living_Room label="{item:lights}"
   Switch item=Fan_Living_Room label="{item:fan}"
@@ -182,7 +182,7 @@ Frame label="Living Room {widget:room}" {
     }
     
     Frame label="Usage {widget:energy}" {
-      Text item=Meter_Living_Room {unit:W,max:1500}"
+      Text item=Meter_Living_Room label="{unit:W,max:1500}"
     }
     
     Frame label="Lights Color {widget:light-color}" {
