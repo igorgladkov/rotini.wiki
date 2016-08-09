@@ -22,13 +22,10 @@
         <td>Yes</td>
       </tr>
       <tr>
-        <td>pin</td>
+        <td>pin (<a href="Widget-PIN-Security">info</a>)</td>
         <td>Text</td>
         <td>String</td>
         <td>No</td>
-      </tr>
-      <tr>
-        <td colspan="4">additional info about [[Widget PIN Security]]</td>
       </tr>
     </table>
   </dd>
