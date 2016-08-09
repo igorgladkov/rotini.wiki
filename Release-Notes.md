@@ -3,7 +3,7 @@
 - [Garage Door](Garage-Door-Widget) widget
 - [Window Blinds](Window-Blinds-Widget) widget
 
-##### Improvement
+##### Improvements
 - Support for a state based on contact item in [Switch](Switch-Widget) widget
 - Variables replacement support in Tasker plugin
 
