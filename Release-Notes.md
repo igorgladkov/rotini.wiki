@@ -1,3 +1,15 @@
+### 0.22.99
+##### New
+- [Garage Door](Garage-Door-Widget) widget
+- [Window Blinds](Window-Blinds-Widget) widget
+
+##### Improvement
+- Support for a state based on contact item in [Switch](Switch-Widget) widget
+- Variables replacement support in Tasker plugin
+
+##### Removed
+- Deprecated button-on and button-off widgets
+
 ### 0.21.98
 ##### New
 - Embedded pages in [Room View](Room-View-Widget) widget
