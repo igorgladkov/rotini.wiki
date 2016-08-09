@@ -18,6 +18,12 @@
         <td>Yes</td>
       </tr>
       <tr>
+        <td><i>default</i></td>
+        <td>Text</td>
+        <td>Contact</td>
+        <td>No</td>
+      </tr>
+      <tr>
         <td>pin (<a href="Widget-PIN-Security">info</a>)</td>
         <td>Text</td>
         <td>String</td>
@@ -45,6 +51,9 @@
 </dl>
 
 ## Examples
+
+#### Default size
+###### demo.sitemap
 ```
 Frame label="Bedroom Fan {widget:switch,icon:fan}" {
   Switch item=Fan_Bedroom
@@ -52,7 +61,8 @@ Frame label="Bedroom Fan {widget:switch,icon:fan}" {
 ```
 [[images/widget-switch.png]]
 
-#####
+#### Protected
+###### demo.sitemap
 ```
 Frame label="Router Outlet {widget:switch,protected:true,icon:outlet}" {
   Switch item=Outlet_Router
@@ -61,7 +71,28 @@ Frame label="Router Outlet {widget:switch,protected:true,icon:outlet}" {
 [[images/widget-outlet-on.png]]
 [[images/widget-switch-cancel.png]]
 
-##### PIN secured
+
+#### Contact item as state
+###### demo.sitemap
+```
+Frame label="Sliding Doors {widget:switch,icon:door}" {
+  Switch item=Door_Patio
+  Text item=Door_Patio_Sensor
+}
+```
+###### demo.items
+```
+Switch Door_Patio
+
+Contact Sensor_Door_Patio {
+  zwave="11:command=sensor_binary,respond_to_basic=true"
+}
+```
+[[images/widget-switch-1.png]]
+[[images/widget-switch-2.png]]
+
+#### PIN secured
+###### demo.sitemap
 ```
 Frame label="Router {widget:switch,icon:outlet}" {
   Switch item=Outlet_Router
