@@ -1,5 +1,5 @@
 ### 0.22.99
-##### New
+##### Experimental
 - [Garage Door](Garage-Door-Widget) widget
 - [Window Blinds](Window-Blinds-Widget) widget
 
