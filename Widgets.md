@@ -4,6 +4,7 @@
 * [Clock](Clock-Widget)
 * [Clock Square](Clock-Square-Widget)
 * [Energy](Energy-Widget)
+* [Garage Door](Garage-Door-Widget)
 * [Gauge](Gauge-Widget)
 * [Gauge Group](Gauge-Group-Widget)
 * [Light Switch](Light-Switch-Widget)
@@ -27,3 +28,4 @@
 * [Weather Advanced](Weather-Advanced-Widget)
 * [Weather Forecast](Weather-Forecast-Widget)
 * [Weight](Weight-Widget)
+* [Window Blinds](Window-Blinds-Widget)
