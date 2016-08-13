@@ -29,10 +29,23 @@
 
 ## Examples
 
+#### Default
 ###### example.sitemap
 ```
 Frame label="Noise Sensor {binary-sensor}" {
   Text item=Sensor_Noise
+}
+```
+###### example.sitemap
+```
+Contact Sensor_Noise
+```
+
+#### Inverted state
+###### example.sitemap
+```
+Frame label="Noise Sensor {binary-sensor}" {
+  Text item=Sensor_Noise label="{inverted:true}"
 }
 ```
 ###### example.sitemap
