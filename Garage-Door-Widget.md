@@ -126,7 +126,7 @@ Frame label="Garage {widget:garage-door}" {
 ###### demo.items
 ```
 Rollershutter Shutter_Garage_Door {
-  zwave="11", invert_percent=true
+  zwave="11"
 }
 ```
 
