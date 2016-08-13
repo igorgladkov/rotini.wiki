@@ -29,10 +29,25 @@
 
 ## Examples
 
+#### Default
 ###### example.sitemap
 ```
 Frame label="Living Room {window-sensor}" {
   Text item=Sensor_Window_Living_Room
+}
+```
+###### example.sitemap
+```
+Contact Sensor_Window_Living_Room {
+  zwave="11:command=sensor_binary,respond_to_basic=true"
+}
+```
+
+#### Inverted state
+###### example.sitemap
+```
+Frame label="Living Room {window-sensor}" {
+  Text item=Sensor_Window_Living_Room label="{inverted:true}"
 }
 ```
 ###### example.sitemap
