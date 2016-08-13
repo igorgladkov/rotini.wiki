@@ -10,81 +10,94 @@
         <th>Element</th>
         <th>Item</th>
         <th>Required</th>
+        <th>Config</th>
       </tr>
       <tr>
         <td>switch</td>
         <td>Switch</td>
         <td>Switch</td>
         <td>No</td>
+        <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td>lights</td>
         <td>Switch</td>
         <td>Switch</td>
         <td>No</td>
+        <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td>fan</td>
         <td>Switch</td>
         <td>Switch</td>
         <td>No</td>
+        <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td>lock</td>
         <td>Switch</td>
         <td>Switch</td>
         <td>No</td>
+        <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td>sensor</td>
         <td>Text</td>
         <td>Contact</td>
         <td>No</td>
+        <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td>door</td>
         <td>Text</td>
         <td>Contact</td>
         <td>No</td>
+        <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td>window</td>
         <td>Text</td>
         <td>Contact</td>
         <td>No</td>
+        <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td>motion</td>
         <td>Text</td>
         <td>Contact</td>
         <td>No</td>
+        <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td>temperature</td>
         <td>Text</td>
         <td>Number</td>
         <td>No</td>
+        <td></td>
       </tr>
       <tr>
         <td>humidity</td>
         <td>Text</td>
         <td>Number</td>
         <td>No</td>
+        <td></td>
       </tr>
       <tr>
         <td>air-quality</td>
         <td>Text</td>
         <td>Number</td>
         <td>No</td>
+        <td></td>
       </tr>
       <tr>
         <td>pin (<a href="Widget-PIN-Security">info</a>)</td>
         <td>Text</td>
         <td>String</td>
         <td>No</td>
+        <td></td>
       </tr>
       <tr>
-        <td colspan="4">Between 3 and 6 item configs could be specified depending on the size.<br />Items can be used more than once. <br />Order of items is preserved in UI</td>
+        <td colspan="5">Between 3 and 6 item configs could be specified depending on the size.<br />Items can be used more than once. <br />Order of items is preserved in UI</td>
       </tr>
     </table>
   </dd>
