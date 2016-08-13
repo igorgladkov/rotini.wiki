@@ -12,7 +12,7 @@
         <th>Required</th>
         <th>Config</th>
       </tr>
-      <tr>
+      <tr valign="top">
         <td><i>default</i></td>
         <td>Text</td>
         <td>Contact<br />Switch</td>
