@@ -29,10 +29,25 @@
 
 ## Examples
 
+#### Default
 ###### example.sitemap
 ```
 Frame label="Backyard {door-sensor}" {
   Text item=Sensor_Door_Backyard
+}
+```
+###### example.sitemap
+```
+Contact Sensor_Door_Backyard {
+  zwave="11:command=sensor_binary,respond_to_basic=true"
+}
+```
+
+#### Inverted state
+###### example.sitemap
+```
+Frame label="Backyard {door-sensor}" {
+  Text item=Sensor_Door_Backyard label="{inverted:true}"
 }
 ```
 ###### example.sitemap
