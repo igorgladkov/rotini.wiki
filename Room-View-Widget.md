@@ -17,6 +17,7 @@
         <td>Image</td>
         <td><i>None</i></td>
         <td>Yes</td>
+        <td></td>
       </tr>
       <tr>
         <td>switch</td>
