@@ -16,14 +16,14 @@
         <td><i>default</i></td>
         <td>Text</td>
         <td>Rollershutter</td>
-        <td>Yes (unless switch item is used)</td>
+        <td>Yes or switch item</td>
         <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td><i>default</i></td>
         <td>Switch</td>
         <td>Switch</td>
-        <td>Yes (unless roller shutter item is used)</td>
+        <td>Yes or roller-shutter item</td>
         <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
