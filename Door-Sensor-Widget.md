@@ -31,13 +31,13 @@
 
 ###### example.sitemap
 ```
-Frame label="Basement {door-sensor}" {
-  Text item=Sensor_Door_Basement
+Frame label="Backyard {door-sensor}" {
+  Text item=Sensor_Door_Backyard
 }
 ```
 ###### example.sitemap
 ```
-Contact Sensor_Door_Basement {
+Contact Sensor_Door_Backyard {
   zwave="11:command=sensor_binary,respond_to_basic=true"
 }
 ```
