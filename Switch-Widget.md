@@ -10,24 +10,28 @@
         <th>Element</th>
         <th>Item</th>
         <th>Required</th>
+        <th>Config</th>
       </tr>
       <tr>
         <td><i>default</i></td>
         <td>Switch</td>
         <td>Switch</td>
         <td>Yes</td>
+        <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td><i>default</i></td>
         <td>Text</td>
         <td>Contact</td>
         <td>No</td>
+        <td>inverted: <i>boolean</i></td>
       </tr>
       <tr>
         <td>pin (<a href="Widget-PIN-Security">info</a>)</td>
         <td>Text</td>
         <td>String</td>
         <td>No</td>
+        <td></td>
       </tr>
     </table>
   </dd>
