@@ -116,6 +116,20 @@ Switch Switch_Blinds_Living_Room {
 ```
 [[images/widget-window-blinds-3.png]]
 
+#### Inverted state
+###### demo.sitemap
+```
+Frame label="Blinds {widget:window-blinds}" {
+  Text item=Shutter_Blinds_Living_Room
+}
+```
+###### demo.items
+```
+Rollershutter Shutter_Blinds_Living_Room {
+  zwave="11"
+}
+```
+
 #### Protected
 ###### demo.sitemap
 ```
