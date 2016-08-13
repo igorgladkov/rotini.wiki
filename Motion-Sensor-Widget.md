@@ -29,10 +29,25 @@
 
 ## Examples
 
+#### Default
 ###### example.sitemap
 ```
 Frame label="Bedroom {widget:motion-sensor}" {
   Text item=Sensor_Motion_Bedroom
+}
+```
+###### example.sitemap
+```
+Contact Sensor_Motion_Bedroom {
+  zwave="11:command=sensor_binary,respond_to_basic=true"
+}
+```
+
+#### Inverted state
+###### example.sitemap
+```
+Frame label="Bedroom {widget:motion-sensor}" {
+  Text item=Sensor_Motion_Bedroom label="{inverted:true}"
 }
 ```
 ###### example.sitemap
