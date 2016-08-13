@@ -24,6 +24,7 @@
         <td>Text</td>
         <td>String</td>
         <td>No</td>
+        <td></td>
       </tr>
     </table>
   </dd>
