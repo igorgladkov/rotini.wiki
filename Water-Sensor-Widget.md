@@ -29,10 +29,25 @@
 
 ## Examples
 
+#### Default
 ###### example.sitemap
 ```
 Frame label="Basement {water-sensor}" {
   Text item=Sensor_Water_Basement
+}
+```
+###### example.sitemap
+```
+Contact Sensor_Water_Basement {
+  zwave="11:command=sensor_binary,respond_to_basic=true"
+}
+```
+
+#### Inverted state
+###### example.sitemap
+```
+Frame label="Basement {water-sensor}" {
+  Text item=Sensor_Water_Basement label="{inverted:true}"
 }
 ```
 ###### example.sitemap
