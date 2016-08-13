@@ -116,6 +116,20 @@ Switch Switch_Door_Garage {
 ```
 [[images/widget-garage-door-1.png]]
 
+#### Inverted state
+###### demo.sitemap
+```
+Frame label="Garage {widget:garage-door}" {
+  Text item=Shutter_Garage_Door label="{inverted:true}"
+}
+```
+###### demo.items
+```
+Rollershutter Shutter_Garage_Door {
+  zwave="11", invert_percent=true
+}
+```
+
 #### Protected
 ###### demo.sitemap
 ```
