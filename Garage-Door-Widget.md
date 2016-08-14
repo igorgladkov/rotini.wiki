@@ -65,13 +65,13 @@
 
 #### Roller shutter item
 Shown in progress until roller shutter state is updated and matching target state
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Garage {widget:garage-door}" {
   Text item=Shutter_Garage_Door
 }
 ```
-###### demo.items
+###### example.items
 ```
 Rollershutter Shutter_Garage_Door {
   zwave="11"
@@ -81,14 +81,14 @@ Rollershutter Shutter_Garage_Door {
 
 #### Contact item as state
 Shown in progress until contact state is updated and matching switch target state
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Garage {widget:garage-door}" {
   Switch item=Switch_Door_Garage
   Text item=Sensor_Door_Garage
 }
 ```
-###### demo.items
+###### example.items
 ```
 Switch Switch_Door_Garage {
   zwave="11"
@@ -102,13 +102,13 @@ Contact Sensor_Door_Garage {
 
 #### Manual update switch item
 Shown in progress until state is updated
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Garage {widget:garage-door}" {
   Switch item=Switch_Door_Garage
 }
 ```
-###### demo.items
+###### example.items
 ```
 Switch Switch_Door_Garage {
   zwave="11", autoupdate="false"
@@ -117,13 +117,13 @@ Switch Switch_Door_Garage {
 [[images/widget-garage-door-1.png]]
 
 #### Inverted state
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Garage {widget:garage-door}" {
   Text item=Shutter_Garage_Door label="{inverted:true}"
 }
 ```
-###### demo.items
+###### example.items
 ```
 Rollershutter Shutter_Garage_Door {
   zwave="11"
@@ -131,13 +131,13 @@ Rollershutter Shutter_Garage_Door {
 ```
 
 #### Protected
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Garage {widget:garage-door,protected:true}" {
   Text item=Shutter_Garage_Door
 }
 ```
-###### demo.items
+###### example.items
 ```
 Rollershutter Shutter_Garage_Door {
   zwave="11"
@@ -145,14 +145,14 @@ Rollershutter Shutter_Garage_Door {
 ```
 
 #### PIN secured
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Garage {widget:garage-door,protected:true}" {
   Text item=Shutter_Garage_Door
   Text label="{item:pin} [A6xnQhbz4Vx2HuGl4lXwZ5U2I8iziLRFnhP5eNfIRvQ]"
 }
 ```
-###### demo.items
+###### example.items
 ```
 Rollershutter Shutter_Garage_Door {
   zwave="11"
