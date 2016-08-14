@@ -65,13 +65,13 @@
 
 #### Roller shutter item
 Shown in progress until roller shutter state is updated and matching target state
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Blinds {widget:window-blinds}" {
   Text item=Shutter_Blinds_Living_Room
 }
 ```
-###### demo.items
+###### example.items
 ```
 Rollershutter Shutter_Blinds_Living_Room {
   zwave="11"
@@ -81,14 +81,14 @@ Rollershutter Shutter_Blinds_Living_Room {
 
 #### Contact item as state
 Shown in progress until contact state is updated and matching switch target state
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Blinds {widget:window-blinds}" {
   Switch item=Switch_Blinds_Living_Room
   Text item=Sensor_Blinds_Living_Room
 }
 ```
-###### demo.items
+###### example.items
 ```
 Switch Switch_Blinds_Living_Room {
   zwave="11"
@@ -102,13 +102,13 @@ Contact Sensor_Blinds_Living_Room {
 
 #### Manual update switch item
 Shown in progress until state is updated
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Blinds {widget:window-blinds}" {
   Switch item=Switch_Blinds_Living_Room
 }
 ```
-###### demo.items
+###### example.items
 ```
 Switch Switch_Blinds_Living_Room {
   zwave="11", autoupdate="false"
@@ -117,13 +117,13 @@ Switch Switch_Blinds_Living_Room {
 [[images/widget-window-blinds-3.png]]
 
 #### Inverted state
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Blinds {widget:window-blinds}" {
-  Text item=Shutter_Blinds_Living_Room
+  Text item=Shutter_Blinds_Living_Room label="{inverted:true}"
 }
 ```
-###### demo.items
+###### example.items
 ```
 Rollershutter Shutter_Blinds_Living_Room {
   zwave="11"
@@ -131,13 +131,13 @@ Rollershutter Shutter_Blinds_Living_Room {
 ```
 
 #### Protected
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Blinds {widget:window-blinds,protected:true}" {
   Text item=Shutter_Blinds_Living_Room
 }
 ```
-###### demo.items
+###### example.items
 ```
 Rollershutter Shutter_Blinds_Living_Room {
   zwave="11"
@@ -145,14 +145,14 @@ Rollershutter Shutter_Blinds_Living_Room {
 ```
 
 #### PIN secured
-###### demo.sitemap
+###### example.sitemap
 ```
 Frame label="Blinds {widget:window-blinds,protected:true}" {
   Text item=Shutter_Blinds_Living_Room
   Text label="{item:pin} [A6xnQhbz4Vx2HuGl4lXwZ5U2I8iziLRFnhP5eNfIRvQ]"
 }
 ```
-###### demo.items
+###### example.items
 ```
 Rollershutter Shutter_Blinds_Living_Room {
   zwave="11"
