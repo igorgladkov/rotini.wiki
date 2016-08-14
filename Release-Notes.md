@@ -1,3 +1,14 @@
+### 0.23.100
+##### Experimental
+- Announcements (voice announcement on item update)
+
+##### New
+- Inverted state support for all contact, switch or roller-shutter items (includes [#167](../issues/167))
+
+##### Fixes
+- Image is not refreshing in Camera widget
+- Various fixes for [Garage Door](Garage-Door-Widget) and [Window Blinds](Window-Blinds-Widget) widgets
+
 ### 0.22.99
 ##### Experimental
 - [Garage Door](Garage-Door-Widget) widget
