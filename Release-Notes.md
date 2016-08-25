@@ -1,3 +1,9 @@
+### 0.23.102
+- Bug fixes and small improvements
+
+### 0.23.101
+- Bug fixes
+
 ### 0.23.100
 ##### Experimental
 - Announcements (voice announcement on item update)
