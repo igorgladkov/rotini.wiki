@@ -1,3 +1,10 @@
+### 0.24.104
+##### Experimental
+- Support for item updates through MQTT
+
+##### Fixes
+- Number of crash fixes
+
 ### 0.23.103
 - Bug fixes and small improvements
 
