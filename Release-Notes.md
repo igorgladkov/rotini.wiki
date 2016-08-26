@@ -1,6 +1,6 @@
 ### 0.24.104
 ##### Experimental
-- Support for item updates through MQTT
+- Support for [item updates through MQTT](https://github.com/igorgladkov/rotini/wiki/Experimental/_edit#mqtt-event-stream)
 
 ##### Fixes
 - Number of crash fixes
