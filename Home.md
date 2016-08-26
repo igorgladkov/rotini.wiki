@@ -19,3 +19,4 @@ The project is currently in closed beta stage. To try it out now - follow these 
 
 ## Features
 * [[Screensaver]]
+* [[Experimental]]
