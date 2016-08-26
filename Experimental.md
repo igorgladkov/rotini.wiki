@@ -3,7 +3,7 @@ This feature allows the app to receive item updates through MQTT, instead of sta
 
 ### MQTT binding setup
 1. Install [MQTT binding](https://github.com/openhab/openhab/wiki/MQTT-Binding)
-2. Configure [event bus](https://github.com/openhab/openhab/wiki/MQTT-Binding#event-bus-binding-configuration). At least `broker` and `statePublishTopic` properties should configured
+2. Configure [event bus](https://github.com/openhab/openhab/wiki/MQTT-Binding#event-bus-binding-configuration) - at least `broker` and `statePublishTopic` properties should be configured
 ```
   mqtt-eventbus:broker=mqtt-home
   mqtt-eventbus:statePublishTopic=openhab/items/${item}/state
@@ -12,9 +12,9 @@ This feature allows the app to receive item updates through MQTT, instead of sta
 ### App settings
 1. Go to Settings -> Experimental -> MQTT event stream
 2. Enable the feature
-3. Provide MQTT server URL - it should include a port number  
+3. Provide MQTT server URL (it should include a port number):  
 `tcp://192.168.0.1:1883`
-4. Provide MQTT topic - it should be exactly as specified in `statePublishTopic` property in binding config  
+4. Provide MQTT topic - it should be exactly as specified in `statePublishTopic` property in binding config:  
 `openhab/items/${item}/state`
 
 ### Additional notes
