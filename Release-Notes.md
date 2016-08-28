@@ -1,3 +1,11 @@
+### 0.25.105
+##### Fixes
+- Pin secured widgets do not perform action after pin is verified [#169](../issues/169)
+- Window Sensor widget does not accept switch item [#174](../issues/174)
+- More clarity in last location report status [#155](../issues/155)
+- Pin dialog doesn't fit on smaller screens in landscape mode [#113](../issues/113)
+- Crash fix after rotation while pin dialog is open
+
 ### 0.24.104
 ##### Experimental
 - Support for [item updates through MQTT](https://github.com/igorgladkov/rotini/wiki/Experimental#mqtt-event-stream)
