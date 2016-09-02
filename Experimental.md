@@ -18,4 +18,4 @@ This feature allows the app to receive item updates through MQTT, instead of sta
 `openhab/items/${item}/state`
 
 ### Additional notes
-When MQTT event streaming is enabled, the default OpenHAB API for item updates is disabled, so MQTT would be the only way to get the updates. However, initial data load and periodic refreshes for sitemaps and items will still be loaded directly through OpenHAB API.
+When MQTT event streaming is **enabled**, the default OpenHAB API for item updates is **disabled**, so MQTT would be the **only** way to get the updates. However, initial data load and periodic refreshes for sitemaps and items will still be loaded directly through OpenHAB API.
