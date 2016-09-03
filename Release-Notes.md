@@ -1,4 +1,7 @@
-### 0.25.105
+### 0.25.107
+- Bug fixes
+
+### 0.25.106
 ##### Fixes
 - Pin secured widgets do not perform action after pin is verified [#169](../issues/169)
 - Window Sensor widget does not accept switch item [#174](../issues/174)
