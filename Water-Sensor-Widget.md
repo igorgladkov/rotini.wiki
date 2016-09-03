@@ -32,7 +32,7 @@
 #### Default
 ###### example.sitemap
 ```
-Frame label="Basement {water-sensor}" {
+Frame label="Basement {widget:water-sensor}" {
   Text item=Sensor_Water_Basement
 }
 ```
@@ -46,7 +46,7 @@ Contact Sensor_Water_Basement {
 #### Inverted state
 ###### example.sitemap
 ```
-Frame label="Basement {water-sensor}" {
+Frame label="Basement {widget:water-sensor}" {
   Text item=Sensor_Water_Basement label="{inverted:true}"
 }
 ```
