@@ -32,7 +32,7 @@
 #### Default
 ###### example.sitemap
 ```
-Frame label="Living Room {window-sensor}" {
+Frame label="Living Room {widget:window-sensor}" {
   Text item=Sensor_Window_Living_Room
 }
 ```
@@ -46,7 +46,7 @@ Contact Sensor_Window_Living_Room {
 #### Inverted state
 ###### example.sitemap
 ```
-Frame label="Living Room {window-sensor}" {
+Frame label="Living Room {widget:window-sensor}" {
   Text item=Sensor_Window_Living_Room label="{inverted:true}"
 }
 ```
