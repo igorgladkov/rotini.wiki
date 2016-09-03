@@ -32,7 +32,7 @@
 #### Default
 ###### example.sitemap
 ```
-Frame label="Backyard {door-sensor}" {
+Frame label="Backyard {widget:door-sensor}" {
   Text item=Sensor_Door_Backyard
 }
 ```
@@ -46,7 +46,7 @@ Contact Sensor_Door_Backyard {
 #### Inverted state
 ###### example.sitemap
 ```
-Frame label="Backyard {door-sensor}" {
+Frame label="Backyard {widget:door-sensor}" {
   Text item=Sensor_Door_Backyard label="{inverted:true}"
 }
 ```
