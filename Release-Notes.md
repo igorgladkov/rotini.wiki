@@ -1,6 +1,6 @@
 ### 0.26.110
 ##### Improvements
-- Notification for incompatible sitemaps (non-compatible sitemaps will be filtered out in the next release)
+- Notification for [incompatible sitemaps](Sitemaps#compatibility) (non-compatible sitemaps will be filtered out in the next release)
 - Requirement to setup ping item on the server for OpenHAB 1.x users
 
 ##### Fixes
@@ -23,7 +23,7 @@
 
 ### 0.24.104
 ##### Experimental
-- Support for [item updates through MQTT](https://github.com/igorgladkov/rotini/wiki/Experimental#mqtt-event-stream)
+- Support for [item updates through MQTT](Experimental#mqtt-event-stream)
 
 ##### Fixes
 - Number of crash fixes
