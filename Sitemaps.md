@@ -4,10 +4,19 @@ The sitemap configuration goes as follows:
 * Each defined sitemap page (Text block) makes one tab on a sitemap page
 * Each defined frame (inside sitemap or sitemap page) makes one widget
 
-### Examples
+### Configuration
+
+#### Compatibility
+Each sitemap that is configured to work with the app should be have `{rotini:true}` in its label.
+````
+sitemap home label="Home {rotini:true}"
+{
+  [CONFIG]
+}
+````
 
 #### List of sitemaps
-Compatible sitemap labels will be shown as items in the list. Each sitemap that is configured to work with the app should be have `{rotini:true}` in its label
+Compatible sitemap labels will be shown as items in the list.
 
 [[images/screenshot-1.png]]
 
