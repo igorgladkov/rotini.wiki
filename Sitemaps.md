@@ -7,13 +7,13 @@ The sitemap configuration goes as follows:
 ### Examples
 
 #### List of sitemaps
-Sitemap labels will be shown as items in the list.
+Compatible sitemap labels will be shown as items in the list. Each sitemap that is configured to work with the app should be have `{rotini:true}` in its label
 
 [[images/screenshot-1.png]]
 
 Each sitemap can also have a custom icon that will be shown in the list:
 ````
-sitemap home label="Home {icon:home}"
+sitemap home label="Home {rotini:true,icon:home}"
 {
   [CONFIG]
 }
@@ -21,7 +21,7 @@ sitemap home label="Home {icon:home}"
 
 #### Sitemap (no pages)
 ```
-sitemap location label="Location"
+sitemap location label="Location {rotini:true}"
 {
   Frame label="{widget:mode}" {
     [CONFIG]
@@ -41,7 +41,7 @@ sitemap location label="Location"
 #### Sitemap with pages
 Text block labels will be shown as tabs  
 ```
-sitemap home label="Home"
+sitemap home label="Home {rotini:true}"
 {
   Text label="Lights" {
     [CONFIG]
@@ -75,7 +75,7 @@ After sitemap is unlocked it will stay that way until either of the following:
 
 Below is an example of a sitemap secured by PIN 1234:
 ```
-sitemap secured label="Secured"
+sitemap secured label="Secured {rotini:true}"
 {
   Text label="{item:pin} [A6xnQhbz4Vx2HuGl4lXwZ5U2I8iziLRFnhP5eNfIRvQ]"
 
@@ -87,7 +87,7 @@ sitemap secured label="Secured"
 
 PIN can also be configured through an item:
 ```
-sitemap secured label="Secured"
+sitemap secured label="Secured {rotini:true}"
 {
   Text item=Pin_Hash label="{item:pin}"
 
@@ -119,7 +119,7 @@ https://source.unsplash.com/category/nature/1600x900
 There are 2 ways to define backdrop:
 * Using Image element with static URL
   ```
-  sitemap backdrop label="Home"
+  sitemap backdrop label="Home {rotini:true}"
   {
     Image label="{item:backdrop}" url="https://source.unsplash.com/category/nature/1600x900"
 
@@ -128,7 +128,7 @@ There are 2 ways to define backdrop:
   ```
 * Using Text element with a String item that has backdrop URL. This allows for dynamic backdrop images.
   ```
-  sitemap backdrop label="Home"
+  sitemap backdrop label="Home {rotini:true}"
   {
     Text item=Image_Backdrop label="{item:backdrop}"
 
@@ -138,7 +138,7 @@ There are 2 ways to define backdrop:
 
 To specify backdrop for specific orientation use either _backdrop-landscape_ or _backdrop-portrait_ item.
   ```
-  sitemap backdrop label="Home"
+  sitemap backdrop label="Home {rotini:true}"
   {
     Image label="{item:backdrop-landscape}" url="https://source.unsplash.com/category/nature/1600x900"
     Image label="{item:backdrop-portrait}" url="https://source.unsplash.com/category/nature/900x1600"
