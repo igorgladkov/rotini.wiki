@@ -1,3 +1,12 @@
+### 0.26.110
+##### Improvements
+- Notification for incompatible sitemaps (non-compatible sitemaps will be filtered out in the next release)
+- Requirement to setup ping item on the server for OpenHAB 1.x users
+
+##### Fixes
+- Fixes for MJPEG streams
+- Other small bug fixes
+
 ### 0.25.108
 - Bug fixes
 
