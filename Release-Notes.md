@@ -4,7 +4,7 @@
 - Requirement to [setup a special ping item](Additional-Steps-for-OpenHAB-1.x-Users) on the server for OpenHAB 1.x users to detect broken live item updates (check itself will be enabled in the next release)
 
 ##### Fixes
-- Fixes for MJPEG streams
+- Crash fixes for MJPEG streams
 - Other small bug fixes
 
 ### 0.25.108
