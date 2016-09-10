@@ -37,7 +37,7 @@
       </tr>
       <tr>
         <td>control</td>
-        <td>Group</td>
+        <td>Default</td>
         <td>Player</td>
         <td>Yes (OpenHAB 2)</td>
       </tr>
