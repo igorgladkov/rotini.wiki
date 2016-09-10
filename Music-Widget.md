@@ -110,7 +110,7 @@ Frame label="{widget:music,size:2x1}" {
   Text item=Music_Track label="{item:track}"
   Text item=Music_Album label="{item:album}"
   Text item=Music_Artist label="{item:artist}"
-  Group item=Music_Control label="{item:control}"
+  Default item=Music_Control label="{item:control}"
   Setpoint item=Music_Volume label="{item:volume}"
   Switch item=Music_Mute label="{item:mute}"
 }
