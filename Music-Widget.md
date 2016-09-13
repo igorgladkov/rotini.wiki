@@ -37,7 +37,7 @@
       </tr>
       <tr>
         <td>control</td>
-        <td>Default</td>
+        <td>Switch</td>
         <td>Player</td>
         <td>Yes (OpenHAB 2)</td>
       </tr>
@@ -110,7 +110,7 @@ Frame label="{widget:music,size:2x1}" {
   Text item=Music_Track label="{item:track}"
   Text item=Music_Album label="{item:album}"
   Text item=Music_Artist label="{item:artist}"
-  Default item=Music_Control label="{item:control}"
+  Switch item=Music_Control label="{item:control}"
   Setpoint item=Music_Volume label="{item:volume}"
   Switch item=Music_Mute label="{item:mute}"
 }
