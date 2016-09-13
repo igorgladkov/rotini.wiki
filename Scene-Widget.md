@@ -21,11 +21,11 @@
         </td>
         <td>Yes (unless separate switch items are used)</td>
       </tr>
-      <tr>
+      <tr valign="top">
         <td><i>default</i></td>
         <td>Switch</td>
         <td>Switch</td>
-        <td>2-5 switch items required, unless selection item is used</td>
+        <td>2-5 switch items required (unless selection item is used)</td>
       </tr>
       <tr>
         <td>pin (<a href="Widget-PIN-Security">info</a>)</td>
