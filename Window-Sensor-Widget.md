@@ -36,7 +36,7 @@ Frame label="Living Room {widget:window-sensor}" {
   Text item=Sensor_Window_Living_Room
 }
 ```
-###### example.sitemap
+###### example.items
 ```
 Contact Sensor_Window_Living_Room {
   zwave="11:command=sensor_binary,respond_to_basic=true"
@@ -50,7 +50,7 @@ Frame label="Living Room {widget:window-sensor}" {
   Text item=Sensor_Window_Living_Room label="{inverted:true}"
 }
 ```
-###### example.sitemap
+###### example.items
 ```
 Contact Sensor_Window_Living_Room {
   zwave="11:command=sensor_binary,respond_to_basic=true"
