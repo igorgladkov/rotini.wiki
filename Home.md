@@ -1,3 +1,10 @@
+## LEGACY VERSION (DEPRECATED)
+This is a wiki for legacy version of Project Rotini. Google+ community requests are not accepted anymore.  
+Instead, please join the new community at <https://community.projectrotini.com>.
+
+***
+
+
 #### What is Project Rotini?
 An alternative OpenHAB Android client with dashboard-like interface, Tasker integration, theming, and more.
 
